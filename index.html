@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>note 観測ノート</title>
+<style>
+:root{--bg:#f7f5f1;--card:#fff;--ink:#22201c;--dim:#76706a;--line:#e4dfd7;--acc:#c0692b;--acc2:#3f7f8c;--seed:#b9b2a8}
+@media (prefers-color-scheme:dark){:root{--bg:#171513;--card:#211e1b;--ink:#efe9e1;--dim:#a39b91;--line:#38332e;--acc:#e8935a;--acc2:#6fb3c0;--seed:#6a635b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic UI",sans-serif;font-size:15px;line-height:1.6}
+main{max-width:960px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:22px;margin:0}
+.sub{color:var(--dim);font-size:13px;margin:2px 0 16px}
+h2{font-size:16px;margin:28px 0 8px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.tile b{display:block;font-size:26px;line-height:1.2}
+.tile span{color:var(--dim);font-size:13px}
+.tile i{font-style:normal;font-size:13px;color:var(--acc2);margin-left:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.range{display:flex;gap:6px;margin-bottom:6px}
+.range button{font:inherit;font-size:13px;border:1px solid var(--line);background:none;color:var(--dim);border-radius:6px;padding:2px 10px;cursor:pointer}
+.range button.on{border-color:var(--acc);color:var(--acc)}
+svg{display:block;width:100%;height:auto}
+.axis{fill:var(--dim);font-size:11px}
+.grid{stroke:var(--line);stroke-width:1}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:normal;font-size:13px;cursor:pointer;white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{display:inline-block;height:9px;background:var(--acc);border-radius:2px;vertical-align:middle;margin-left:6px;opacity:.75}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+.small{color:var(--dim);font-size:12px;margin-top:6px}
+a{color:var(--acc2)}
+.wrap{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>note 観測ノート</h1>
+<div class="sub" id="upd">読み込み中…</div>
+<div class="tiles" id="tiles"></div>
+
+<h2>フォロワーの推移</h2>
+<div class="card"><div class="range" data-for="fol"></div><div id="fol"></div>
+<div class="small">白抜きの点は、記録を始める前に手で書き留めていた数。塗りの点は毎日の自動の記録。</div></div>
+
+<h2>スキが付いた日</h2>
+<div class="card"><div class="range" data-for="lk"></div><div id="lk"></div>
+<div class="small">棒は1日に付いたスキ、線は合計。スキの付いた日時から数えるので、記録を始める前の分も入っている(ログインして付いたスキだけ)。</div></div>
+
+<h2>最近伸びた記事</h2>
+<div class="cols"><div class="card"><b>昨日と今日</b><div id="top1"></div></div><div class="card"><b>直近7日</b><div id="top7"></div></div></div>
+
+<h2>どんな記事が伸びたか(公開から7日のスキ)</h2>
+<div class="cols" id="groups"></div>
+<div class="small" id="gnote"></div>
+
+<h2>記事の一覧</h2>
+<div class="card wrap"><table id="arts"></table></div>
+<div class="small">閲覧数はログインしないと取れないので、ここには入っていない。分類は note が中身から自動で付けるもの(番号から名前への対応は推定)。</div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let S=null;
+fetch('data/summary.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{S=s;render();}).catch(e=>{$('upd').textContent='記録を読み込めませんでした: '+e;});
+
+function render(){
+  $('upd').textContent='最終更新 '+S.updated+'(毎晩23時半ごろに自動で記録)';
+  const df=S.followers_diff==null?'':`<i>${S.followers_diff>=0?'+':''}${S.followers_diff} 前日比</i>`;
+  $('tiles').innerHTML=[['フォロワー',S.followers_now+df],['スキの合計',S.likes_total],['直近7日のスキ',S.likes_7d],['今日のスキ',S.likes_today],['記事',S.notes_count+' 本']]
+    .map(([k,v])=>`<div class="tile"><span>${k}</span><b>${v}</b></div>`).join('');
+  ranges('fol',drawFol);ranges('lk',drawLikes);
+  showTop('top1','recent1');showTop('top7','recent7');
+  groups();table('published',-1);
+}
+function ranges(id,fn){const box=document.querySelector(`.range[data-for="${id}"]`);const opts=[['30日',30],['90日',90],['全期間',0]];
+  box.innerHTML=opts.map(([t,n],i)=>`<button data-n="${n}" class="${i===2?'on':''}">${t}</button>`).join('');
+  box.onclick=e=>{const b=e.target.closest('button');if(!b)return;box.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));fn(+b.dataset.n);};fn(0);}
+function cut(arr,n){if(!n)return arr;const last=new Date(arr[arr.length-1].date);const from=new Date(last-n*864e5);return arr.filter(x=>new Date(x.date)>from);}
+const W=900,H=260,P={l:36,r:40,t:12,b:28};
+function frame(xs,ymax,ymax2){const n=xs.length,x=i=>P.l+(n<=1?0:i*(W-P.l-P.r)/(n-1)),y=v=>H-P.b-(v/ymax)*(H-P.t-P.b),y2=v=>H-P.b-(v/(ymax2||1))*(H-P.t-P.b);
+  let g='';for(let k=0;k<=4;k++){const v=Math.round(ymax*k/4),yy=y(v);g+=`<line class="grid" x1="${P.l}" x2="${W-P.r}" y1="${yy}" y2="${yy}"/><text class="axis" x="${P.l-6}" y="${yy+4}" text-anchor="end">${v}</text>`;
+    if(ymax2)g+=`<text class="axis" x="${W-P.r+6}" y="${y2(Math.round(ymax2*k/4))+4}">${Math.round(ymax2*k/4)}</text>`;}
+  const step=Math.max(1,Math.ceil(n/8));xs.forEach((d,i)=>{if(i%step===0||i===n-1)g+=`<text class="axis" x="${x(i)}" y="${H-8}" text-anchor="middle">${d.slice(5).replace('-','/')}</text>`;});
+  return {x,y,y2,g};}
+function nice(v){if(v<=5)return 5;const p=Math.pow(10,Math.floor(Math.log10(v)));return Math.ceil(v/p*2)/2*p;}
+function drawFol(n){
+  // 日ごとに並べ、記録の無い日は前の値をつなぐ(点は記録のある日だけ)
+  const pts=cut(S.followers,n);if(!pts.length){$('fol').innerHTML='';return;}
+  const start=new Date(pts[0].date),end=new Date(pts[pts.length-1].date),days=[];for(let d=new Date(start);d<=end;d=new Date(+d+864e5))days.push(d.toISOString().slice(0,10));
+  const idx=Object.fromEntries(days.map((d,i)=>[d,i]));const ymax=nice(Math.max(...pts.map(p=>p.v))*1.1);const f=frame(days,ymax);
+  const path=pts.map((p,i)=>(i?'L':'M')+f.x(idx[p.date])+','+f.y(p.v)).join('');
+  const dots=pts.map(p=>`<circle cx="${f.x(idx[p.date])}" cy="${f.y(p.v)}" r="3.2" fill="${p.src==='seed'?'var(--card)':'var(--acc)'}" stroke="var(--acc)" stroke-width="1.5"><title>${p.date} ${p.v}人</title></circle>`).join('');
+  $('fol').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="フォロワーの推移">${f.g}<path d="${path}" fill="none" stroke="var(--acc)" stroke-width="2"/>${dots}</svg>`;}
+function drawLikes(n){
+  const arr=cut(S.likes_daily,n);if(!arr.length){$('lk').innerHTML='';return;}
+  const base=arr[0].cum-arr[0].v,ymax=nice(Math.max(...arr.map(a=>a.v))*1.15),ymax2=nice((arr[arr.length-1].cum-base)*1.05);const f=frame(arr.map(a=>a.date),ymax,ymax2);
+  const bw=Math.max(2,(W-P.l-P.r)/arr.length*0.7);
+  const bars=arr.map((a,i)=>`<rect x="${f.x(i)-bw/2}" y="${f.y(a.v)}" width="${bw}" height="${H-P.b-f.y(a.v)}" fill="var(--acc)" opacity=".75"><title>${a.date} ${a.v}</title></rect>`).join('');
+  const line=arr.map((a,i)=>(i?'L':'M')+f.x(i)+','+f.y2(a.cum-base)).join('');
+  $('lk').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="スキが付いた日">${f.g}${bars}<path d="${line}" fill="none" stroke="var(--acc2)" stroke-width="2"/></svg>`;}
+function link(a){return `<a href="https://note.com/sane_salvia3005/n/${a.key}" target="_blank" rel="noopener">${esc(a.title)}</a>`;}
+/* top は window.top と重なるので showTop */ function showTop(id,f){const l=S.articles.filter(a=>a[f]>0).sort((a,b)=>b[f]-a[f]).slice(0,5);
+  $(id).innerHTML=l.length?'<table>'+l.map(a=>`<tr><td>${link(a)}</td><td class="n">+${a[f]}</td></tr>`).join('')+'</table>':'<div class="small">スキは付いていない</div>';}
+function groups(){const G=[['曜日',S.by_weekday],['時間帯',S.by_hour],['分類',S.by_cat],['タグの数',S.by_tags]];
+  $('groups').innerHTML=G.map(([t,rows])=>{const mx=Math.max(1,...rows.map(r=>r.median||0));
+    return `<div class="card"><b>${t}</b><table><tr><th></th><th>本数</th><th>平均</th><th>中央値</th></tr>`+rows.map(r=>`<tr><td>${esc(r.k)}</td><td class="n">${r.n}</td><td class="n">${r.mean}</td><td class="n">${r.median}<span class="bar" style="width:${Math.round(60*(r.median||0)/mx)}px"></span></td></tr>`).join('')+'</table></div>';}).join('');
+  $('gnote').textContent=S.note+'。本数が少ない所は、差があっても偶然のことが多い。';}
+const COLS=[['published','公開'],['title','題'],['cat','分類'],['tags','タグ'],['likes','スキ'],['first7','7日のスキ'],['comments','コメント']];
+let sortK='published',sortD=-1;
+function table(k,d){sortK=k;sortD=d;const l=[...S.articles].sort((a,b)=>(a[k]>b[k]?1:a[k]<b[k]?-1:0)*d);
+  $('arts').innerHTML='<tr>'+COLS.map(([c,t])=>`<th data-k="${c}">${t}${c===k?(d>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+
+    l.map(a=>`<tr><td class="n">${a.published.slice(5,10).replace('-','/')}</td><td>${link(a)}</td><td>${esc(a.cat)}</td><td class="n">${a.tags}</td><td class="n">${a.likes}</td><td class="n">${a.age>=7?a.first7:'('+a.first7+')'}</td><td class="n">${a.comments}</td></tr>`).join('');
+  $('arts').querySelectorAll('th').forEach(th=>th.onclick=()=>table(th.dataset.k,th.dataset.k===sortK?-sortD:-1));}
+</script>
+</body>
+</html>
