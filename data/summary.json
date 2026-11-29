@@ -2,13 +2,13 @@
  "pv_total": 1206,
  "pv_calc": "2026/11/29 11:47",
  "pv_daily": [],
- "updated": "2026-11-29 13:05",
- "followers_now": 50,
- "following_now": 94,
- "followers_diff": null,
- "likes_total": 166,
- "likes_today": 5,
- "likes_7d": 17,
+ "updated": "2026-11-30 06:53",
+ "followers_now": 51,
+ "following_now": 98,
+ "followers_diff": 1,
+ "likes_total": 171,
+ "likes_today": 1,
+ "likes_7d": 22,
  "notes_count": 27,
  "followers": [
   {
@@ -204,6 +204,11 @@
   {
    "date": "2026-11-29",
    "v": 50,
+   "src": "daily"
+  },
+  {
+   "date": "2026-11-30",
+   "v": 51,
    "src": "daily"
   }
  ],
@@ -500,8 +505,13 @@
   },
   {
    "date": "2026-11-29",
-   "v": 5,
-   "cum": 166
+   "v": 9,
+   "cum": 170
+  },
+  {
+   "date": "2026-11-30",
+   "v": 1,
+   "cum": 171
   }
  ],
  "articles": [
@@ -513,12 +523,12 @@
    "hour": 10,
    "cat": "創作全般",
    "tags": 10,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "first7": 3,
-   "recent1": 3,
-   "recent7": 3,
-   "age": 0,
+   "first7": 4,
+   "recent1": 4,
+   "recent7": 4,
+   "age": 1,
    "pv": 0
   },
   {
@@ -529,12 +539,12 @@
    "hour": 21,
    "cat": "詩(推定)",
    "tags": 8,
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
-   "first7": 2,
+   "first7": 3,
    "recent1": 2,
-   "recent7": 2,
-   "age": 1,
+   "recent7": 3,
+   "age": 2,
    "pv": 18
   },
   {
@@ -545,12 +555,12 @@
    "hour": 23,
    "cat": "創作全般",
    "tags": 9,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
-   "first7": 3,
-   "recent1": 2,
-   "recent7": 3,
-   "age": 4,
+   "first7": 4,
+   "recent1": 1,
+   "recent7": 4,
+   "age": 5,
    "pv": 33
   },
   {
@@ -561,12 +571,12 @@
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 9,
-   "likes": 13,
+   "likes": 15,
    "comments": 0,
    "first7": 13,
    "recent1": 2,
-   "recent7": 4,
-   "age": 7,
+   "recent7": 6,
+   "age": 8,
    "pv": 31
   },
   {
@@ -582,7 +592,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 8,
+   "age": 9,
    "pv": 27
   },
   {
@@ -598,7 +608,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 14,
+   "age": 15,
    "pv": 55
   },
   {
@@ -614,7 +624,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 1,
-   "age": 17,
+   "age": 18,
    "pv": 29
   },
   {
@@ -630,7 +640,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 1,
-   "age": 18,
+   "age": 19,
    "pv": 53
   },
   {
@@ -646,7 +656,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 21,
+   "age": 22,
    "pv": 45
   },
   {
@@ -662,7 +672,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 23,
+   "age": 24,
    "pv": 39
   },
   {
@@ -678,7 +688,7 @@
    "first7": 1,
    "recent1": 1,
    "recent7": 1,
-   "age": 24,
+   "age": 25,
    "pv": 40
   },
   {
@@ -694,7 +704,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 27,
    "pv": 43
   },
   {
@@ -710,7 +720,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 29,
+   "age": 30,
    "pv": 31
   },
   {
@@ -726,7 +736,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 30,
+   "age": 31,
    "pv": 35
   },
   {
@@ -742,7 +752,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 33,
    "pv": 41
   },
   {
@@ -758,7 +768,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 36,
+   "age": 37,
    "pv": 58
   },
   {
@@ -774,7 +784,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 40,
    "pv": 72
   },
   {
@@ -788,9 +798,9 @@
    "likes": 11,
    "comments": 0,
    "first7": 9,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 40,
+   "age": 41,
    "pv": 107
   },
   {
@@ -806,7 +816,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 36
   },
   {
@@ -822,7 +832,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 33
   },
   {
@@ -838,7 +848,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 52,
+   "age": 53,
    "pv": 27
   },
   {
@@ -854,7 +864,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": 119
   },
   {
@@ -870,7 +880,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": 40
   },
   {
@@ -886,7 +896,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 38
   },
   {
@@ -902,7 +912,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": 59
   },
   {
@@ -918,7 +928,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 39
   },
   {
@@ -934,7 +944,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 58
   }
  ],
