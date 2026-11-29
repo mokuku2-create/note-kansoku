@@ -38,7 +38,7 @@ a{color:var(--acc2)}.wrap{overflow-x:auto}
 <div class="tiles" id="tiles"></div>
 
 <h2>閲覧の伸び</h2>
-<div class="card"><select id="pick"></select><div id="chart"></div>
+<div class="card"><select id="pick"></select> <select id="metric"><option value="views">閲覧(累計)</option><option value="uu">UU と PV(日ごと)</option></select><div id="chart"></div>
 <div class="small">白抜きの点は手でつけていた台帳の値、塗りの点は毎日の自動の記録。閲覧はページを開いた回数で、人数ではない。</div></div>
 
 <h2>作品の一覧</h2>
@@ -53,15 +53,17 @@ fetch('data/unityroom_summary.json',{cache:'no-store'}).then(r=>r.json()).then(s
 function render(){
   $('upd').textContent='最終更新 '+S.updated+'(毎晩23時半ごろに自動で記録)';
   const wk=S.games.reduce((a,g)=>a+(g.week||0),0),dd=S.games.reduce((a,g)=>a+(g.diff||0),0);
-  $('tiles').innerHTML=[['作品',S.games.length+' 作'],['閲覧の合計',S.views_total.toLocaleString()],['前日からの閲覧',dd],['直近7日の閲覧',wk]].map(([k,v])=>`<div class="tile"><span>${k}</span><b>${v}</b></div>`).join('');
+  const uy=S.games.reduce((a,g)=>a+(g.uu_yday||0),0),u7=S.games.reduce((a,g)=>a+(g.uu_7d||0),0),hasU=S.games.some(g=>g.uu_7d!=null);
+  $('tiles').innerHTML=[['作品',S.games.length+' 作'],['閲覧の合計',S.views_total.toLocaleString()],['前日からの閲覧',dd],['直近7日の閲覧',wk],['UU 昨日(全作)',hasU?uy:'—'],['UU 7日(全作)',hasU?u7:'—']].map(([k,v])=>`<div class="tile"><span>${k}</span><b>${v}</b></div>`).join('');
   $('pick').innerHTML=S.games.map(g=>`<option value="${g.id}">${esc(g.title)}</option>`).join('');
   const first=[...S.games].sort((a,b)=>(b.views||0)-(a.views||0))[0].id;   // 最初は閲覧のいちばん多い作品(記録が長い)
-  $('pick').value=first;$('pick').onchange=()=>draw($('pick').value);draw(first);
+  $('pick').value=first;$('pick').onchange=()=>draw($('pick').value);$('metric').onchange=()=>draw($('pick').value);draw(first);
   table('published',-1);$('note').textContent=S.note+'。「公開から7日」は公開7日目かそれより前の、いちばん近い記録の値。';
 }
 const W=900,H=260,P={l:44,r:16,t:12,b:28};
 function nice(v){if(v<=5)return 5;const p=Math.pow(10,Math.floor(Math.log10(v)));return Math.ceil(v/p*2)/2*p;}
 function draw(id){
+  if($('metric').value==='uu')return drawUU(id);
   const pts=S.series[id]||[];if(!pts.length){$('chart').innerHTML='<div class="small">記録が無い</div>';return;}
   const t0=new Date(pts[0].date),t1=new Date(pts[pts.length-1].date),span=Math.max(1,(t1-t0)/864e5);
   const x=d=>P.l+((new Date(d)-t0)/864e5)/span*(W-P.l-P.r),ymax=nice(Math.max(...pts.map(p=>p.v))*1.08),y=v=>H-P.b-v/ymax*(H-P.t-P.b);
@@ -70,12 +72,20 @@ function draw(id){
   const path=pts.map((p,i)=>(i?'L':'M')+x(p.date)+','+y(p.v)).join('');
   const dots=pts.map(p=>`<circle cx="${x(p.date)}" cy="${y(p.v)}" r="3" fill="${p.src==='seed'?'var(--card)':'var(--acc)'}" stroke="var(--acc)" stroke-width="1.5"><title>${p.date} ${p.v}</title></circle>`).join('');
   $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="閲覧の伸び">${g}<path d="${path}" fill="none" stroke="var(--acc)" stroke-width="2"/>${dots}</svg>`;}
-const COLS=[['published','投稿日'],['title','題'],['views','閲覧'],['diff','前日比'],['week','7日'],['first7','公開から7日'],['ratings','評価'],['comments','コメント'],['boards','板(見える件数/登録)']];
+// UU と PV(日ごと。ログインの要る数字なので、PC の予定タスクが取れた日まで)
+function drawUU(id){
+  const a=(S.uu_series||{})[id]||[];if(!a.length){$('chart').innerHTML='<div class="small">UU の記録がまだ無い(毎朝の予定タスクが取る)</div>';return;}
+  const ymax=nice(Math.max(...a.map(x=>x.pv))*1.15),n=a.length,x=i=>P.l+(n<=1?0:i*(W-P.l-P.r)/(n-1)),y=v=>H-P.b-v/ymax*(H-P.t-P.b),bw=Math.max(3,(W-P.l-P.r)/n*0.35);
+  let g='';for(let k=0;k<=4;k++){const v=Math.round(ymax*k/4);g+=`<line class="grid" x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}"/><text class="axis" x="${P.l-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;}
+  const step=Math.max(1,Math.ceil(n/8));a.forEach((d,i)=>{if(i%step===0||i===n-1)g+=`<text class="axis" x="${x(i)}" y="${H-8}" text-anchor="middle">${d.date.slice(5).replace('-','/')}</text>`;});
+  const bars=a.map((d,i)=>`<rect x="${x(i)-bw}" y="${y(d.uu)}" width="${bw}" height="${H-P.b-y(d.uu)}" fill="var(--acc)"><title>${d.date} UU ${d.uu}</title></rect><rect x="${x(i)}" y="${y(d.pv)}" width="${bw}" height="${H-P.b-y(d.pv)}" fill="var(--acc2)" opacity=".6"><title>${d.date} PV ${d.pv}</title></rect>`).join('');
+  $('chart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="日ごとの UU と PV">${g}${bars}</svg><div class="small">橙=UU(人数)、青=PV。</div>`;}
+const COLS=[['published','投稿日'],['title','題'],['views','閲覧'],['diff','前日比'],['week','7日'],['first7','公開から7日'],['uu_yday','UU 昨日'],['uu_7d','UU 7日'],['ratings','評価'],['comments','コメント'],['boards','板(見える/登録)'],['boards_total','板の総数']];
 let sk='published',sd=-1;
 function val(g,k){return k==='boards'?(g.boards[0]?g.boards[0].n:-1):(g[k]??-1);}
 function table(k,d){sk=k;sd=d;const l=[...S.games].sort((a,b)=>{const A=val(a,k),B=val(b,k);return (A>B?1:A<B?-1:0)*d;});
   $('tbl').innerHTML='<tr>'+COLS.map(([c,t])=>`<th data-k="${c}">${t}${c===k?(d>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+
-   l.map(g=>`<tr><td class="n">${(g.published||'').slice(5).replace('-','/')}</td><td><a href="https://unityroom.com/games/${g.id}" target="_blank" rel="noopener">${esc(g.title)}</a></td><td class="n">${g.views??''}</td><td class="n">${g.diff==null?'':(g.diff>=0?'+':'')+g.diff}</td><td class="n">${g.week==null?'':'+'+g.week}</td><td class="n">${g.first7??''}</td><td class="n">${g.ratings??''}</td><td class="n">${g.comments??''}</td><td class="n">${g.boards.map(b=>b.n+'/'+b.users).join(' ・ ')}</td></tr>`).join('');
+   l.map(g=>`<tr><td class="n">${(g.published||'').slice(5).replace('-','/')}</td><td><a href="https://unityroom.com/games/${g.id}" target="_blank" rel="noopener">${esc(g.title)}</a></td><td class="n">${g.views??''}</td><td class="n">${g.diff==null?'':(g.diff>=0?'+':'')+g.diff}</td><td class="n">${g.week==null?'':'+'+g.week}</td><td class="n">${g.first7??''}</td><td class="n">${g.uu_yday??''}</td><td class="n">${g.uu_7d??''}</td><td class="n">${g.ratings??''}</td><td class="n">${g.comments??''}</td><td class="n">${g.boards.map(b=>b.n+'/'+b.users).join(' ・ ')}</td><td class="n">${(g.boards_total||[]).join(' ・ ')}</td></tr>`).join('');
   $('tbl').querySelectorAll('th').forEach(th=>th.onclick=()=>table(th.dataset.k,th.dataset.k===sk?-sd:-1));}
 </script>
 </body>

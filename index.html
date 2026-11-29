@@ -60,7 +60,7 @@ a{color:var(--acc2)}
 
 <h2>記事の一覧</h2>
 <div class="card wrap"><table id="arts"></table></div>
-<div class="small">閲覧数はログインしないと取れないので、ここには入っていない。分類は note が中身から自動で付けるもの(番号から名前への対応は推定)。</div>
+<div class="small">閲覧数はログインが要るので、毎朝 PC の予定タスクがログイン済みの Chrome で読んだ値(PC が止まっていた日は前の値のまま)。分類は note が中身から自動で付けるもの(番号から名前への対応は推定)。</div>
 </main>
 <script>
 const $=id=>document.getElementById(id);
@@ -71,7 +71,9 @@ fetch('data/summary.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{S=s;ren
 function render(){
   $('upd').textContent='最終更新 '+S.updated+'(毎晩23時半ごろに自動で記録)';
   const df=S.followers_diff==null?'':`<i>${S.followers_diff>=0?'+':''}${S.followers_diff} 前日比</i>`;
-  $('tiles').innerHTML=[['フォロワー',S.followers_now+df],['スキの合計',S.likes_total],['直近7日のスキ',S.likes_7d],['今日のスキ',S.likes_today],['記事',S.notes_count+' 本']]
+  const pd=S.pv_daily&&S.pv_daily.length?S.pv_daily[S.pv_daily.length-1]:null;
+  const pvTile=S.pv_total==null?'—':S.pv_total.toLocaleString()+(pd?`<i>+${pd.v} ${pd.days>1?pd.days+'日で':'前回比'}</i>`:'');
+  $('tiles').innerHTML=[['フォロワー',S.followers_now+df],['閲覧(全期間)',pvTile],['スキの合計',S.likes_total],['直近7日のスキ',S.likes_7d],['今日のスキ',S.likes_today],['記事',S.notes_count+' 本']]
     .map(([k,v])=>`<div class="tile"><span>${k}</span><b>${v}</b></div>`).join('');
   ranges('fol',drawFol);ranges('lk',drawLikes);
   showTop('top1','recent1');showTop('top7','recent7');
@@ -110,11 +112,11 @@ function groups(){const G=[['曜日',S.by_weekday],['時間帯',S.by_hour],['分
   $('groups').innerHTML=G.map(([t,rows])=>{const mx=Math.max(1,...rows.map(r=>r.median||0));
     return `<div class="card"><b>${t}</b><table><tr><th></th><th>本数</th><th>平均</th><th>中央値</th></tr>`+rows.map(r=>`<tr><td>${esc(r.k)}</td><td class="n">${r.n}</td><td class="n">${r.mean}</td><td class="n">${r.median}<span class="bar" style="width:${Math.round(60*(r.median||0)/mx)}px"></span></td></tr>`).join('')+'</table></div>';}).join('');
   $('gnote').textContent=S.note+'。本数が少ない所は、差があっても偶然のことが多い。';}
-const COLS=[['published','公開'],['title','題'],['cat','分類'],['tags','タグ'],['likes','スキ'],['first7','7日のスキ'],['comments','コメント']];
+const COLS=[['published','公開'],['title','題'],['cat','分類'],['tags','タグ'],['pv','閲覧'],['likes','スキ'],['rate','スキ/閲覧'],['first7','7日のスキ'],['comments','コメント']];
 let sortK='published',sortD=-1;
-function table(k,d){sortK=k;sortD=d;const l=[...S.articles].sort((a,b)=>(a[k]>b[k]?1:a[k]<b[k]?-1:0)*d);
+function table(k,d){sortK=k;sortD=d;S.articles.forEach(a=>a.rate=a.pv?Math.round(a.likes/a.pv*1000)/10:-1);const v=(a)=>a[k]??-1;const l=[...S.articles].sort((a,b)=>(v(a)>v(b)?1:v(a)<v(b)?-1:0)*d);
   $('arts').innerHTML='<tr>'+COLS.map(([c,t])=>`<th data-k="${c}">${t}${c===k?(d>0?' ▲':' ▼'):''}</th>`).join('')+'</tr>'+
-    l.map(a=>`<tr><td class="n">${a.published.slice(5,10).replace('-','/')}</td><td>${link(a)}</td><td>${esc(a.cat)}</td><td class="n">${a.tags}</td><td class="n">${a.likes}</td><td class="n">${a.age>=7?a.first7:'('+a.first7+')'}</td><td class="n">${a.comments}</td></tr>`).join('');
+    l.map(a=>`<tr><td class="n">${a.published.slice(5,10).replace('-','/')}</td><td>${link(a)}</td><td>${esc(a.cat)}</td><td class="n">${a.tags}</td><td class="n">${a.pv??''}</td><td class="n">${a.likes}</td><td class="n">${a.rate>=0?a.rate+'%':''}</td><td class="n">${a.age>=7?a.first7:'('+a.first7+')'}</td><td class="n">${a.comments}</td></tr>`).join('');
   $('arts').querySelectorAll('th').forEach(th=>th.onclick=()=>table(th.dataset.k,th.dataset.k===sortK?-sortD:-1));}
 </script>
 </body>

@@ -51,8 +51,27 @@ def main():
                      'views': g['views'], 'diff': (g['views'] - pv) if (pv is not None and g['views'] is not None) else None,
                      'week': (g['views'] - wk) if (wk is not None and g['views'] is not None) else None,
                      'first7': d7, 'ratings': g['ratings'], 'comments': g['comments'], 'boards': g['boards']})
+    # ログインの要る数字(PC の予定タスクが取れた日だけ。data/unityroom_login.json): 日ごとの PV/UU と板の総数
+    login = load('unityroom_login.json', {'pvuu': {}, 'boards': {}})
+    bdays = sorted(login.get('boards', {}))
+    yday = (date.fromisoformat(today) - timedelta(days=1)).isoformat()
+    uu_series = {}
+    for r in rows:
+        days = login['pvuu'].get(r['id'], {})
+        if days:
+            d0 = date.fromisoformat(min(days)); d1 = date.fromisoformat(max(max(days), yday))
+            ser, d = [], d0
+            while d <= d1:            # 表に無い日は 0(unityroom の表は 0 の日を出さない)
+                s = d.isoformat(); pv, uu = days.get(s, [0, 0]); ser.append({'date': s, 'pv': pv, 'uu': uu}); d += timedelta(days=1)
+            uu_series[r['id']] = ser
+            r['uu_yday'] = days.get(yday, [0, 0])[1]
+            r['uu_7d'] = sum(days.get((date.fromisoformat(yday) - timedelta(days=k)).isoformat(), [0, 0])[1] for k in range(7))
+        else:
+            r['uu_yday'] = r['uu_7d'] = None
+        r['boards_total'] = login['boards'][bdays[-1]].get(r['id']) if bdays else None
     rows.sort(key=lambda r: r['published'] or '', reverse=True)
-    out = {'updated': f"{today} {last['time']}", 'games': rows, 'series': series_out,
+    out = {'updated': f"{today} {last['time']}", 'games': rows, 'series': series_out, 'uu_series': uu_series,
+           'login_taken': bdays[-1] if bdays else None,
            'views_total': sum((r['views'] or 0) for r in rows),
            'note': '閲覧はページを開いた回数(人数ではない)。白抜きの点は手でつけた台帳(unityroom-metrics)の値。板は公開のランキングに見える件数で、期限の切れたゲストの記録は消える'}
     with open(os.path.join(DATA, 'unityroom_summary.json'), 'w', encoding='utf-8') as f:

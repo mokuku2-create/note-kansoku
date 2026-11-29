@@ -87,8 +87,19 @@ def main():
         p = date.fromisoformat(a['published'][:10]); mon = (p - timedelta(days=p.weekday())).isoformat()
         weekly[mon] = weekly.get(mon, 0) + 1
 
+    # 閲覧数(ログインが要るので、PC の予定タスクが取れた日だけある。data/note_login.json)
+    login = load('note_login.json', {})
+    lk = sorted(login)
+    pv_now = login[lk[-1]] if lk else None
+    pv_daily = [{'date': b, 'v': login[b]['total_pv'] - login[a]['total_pv'],
+                 'days': (date.fromisoformat(b) - date.fromisoformat(a)).days} for a, b in zip(lk, lk[1:])]
+    for a in arts:
+        a['pv'] = pv_now['notes'].get(a['key']) if pv_now else None
+
     prev = daily[-2] if len(daily) > 1 else None
     summary = {
+        'pv_total': pv_now['total_pv'] if pv_now else None, 'pv_calc': pv_now['calc'] if pv_now else None,
+        'pv_daily': pv_daily,
         'updated': f"{last['date']} {last['time']}",
         'followers_now': last['followers'], 'following_now': last['following'],
         'followers_diff': (last['followers'] - prev['followers']) if prev else None,
