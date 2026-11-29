@@ -18,6 +18,14 @@ note(sane_salvia3005)のフォロワーとスキを、毎晩自動で記録し�
 
 閲覧数(PV)はログインが要るので入れていない。
 
+## unityroom(2026-11-29 に足した)
+
+- ページ: https://mokuku2-create.github.io/note-kansoku/unityroom.html
+- `collect_unityroom.py` が作者ページの作品を見つけ、作品ごとの閲覧・評価・コメントと、板(公開のランキングに見える件数・登録ユーザーの数・1位)を集める。`analyze_unityroom.py` がまとめる。
+- 閲覧はページを開いた回数で、人数(UU)ではない。UU は作者の管理画面(ログイン)にしか無いので取らない。
+- 板の件数は、期限の切れたゲストの記録が消えるので、登録の総数とは違う。
+- 過去の閲覧は、手でつけていた台帳(ClaudeProject3 の docs/unityroom-metrics.md、8/29〜)から読み込んだ(`data/unityroom_seed.json`、減っている点は誤りとして落とした)。
+
 ## 決まり
 
 - 1日1回。ページの間は1秒待つ。失敗は3回までやり直し、取れた分だけ書く。

@@ -26,6 +26,9 @@ jobs:
         run: python collect.py
       - name: analyze
         run: python analyze.py
+      - name: unityroom
+        continue-on-error: true   # unityroom が取れなくても note の記録は残す
+        run: python collect_unityroom.py && python analyze_unityroom.py
       - name: commit
         run: |
           git config user.name "note-kansoku-bot"
