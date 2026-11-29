@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29 13:02",
+ "updated": "2026-11-29 13:06",
  "games": [
   {
    "id": "chumon-kikimasen",
    "title": "注文は聞きません ―第一話 最後の乗務―(体験版)",
    "published": "2026-11-29",
-   "views": 38,
+   "views": 39,
    "diff": null,
    "week": null,
    "first7": null,
@@ -307,7 +307,7 @@
   "chumon-kikimasen": [
    {
     "date": "2026-11-29",
-    "v": 38,
+    "v": 39,
     "src": "daily"
    }
   ],
@@ -2911,6 +2911,6 @@
    }
   ]
  },
- "views_total": 9097,
+ "views_total": 9098,
  "note": "閲覧はページを開いた回数(人数ではない)。白抜きの点は手でつけた台帳(unityroom-metrics)の値。板は公開のランキングに見える件数で、期限の切れたゲストの記録は消える"
 }
