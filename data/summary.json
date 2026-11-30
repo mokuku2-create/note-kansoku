@@ -1,7 +1,13 @@
 {
- "pv_total": 1206,
- "pv_calc": "2026/11/29 11:47",
- "pv_daily": [],
+ "pv_total": 1265,
+ "pv_calc": "2026/11/30 17:58",
+ "pv_daily": [
+  {
+   "date": "2026-11-30",
+   "v": 59,
+   "days": 1
+  }
+ ],
  "updated": "2026-11-30 06:53",
  "followers_now": 51,
  "following_now": 98,
@@ -529,7 +535,7 @@
    "recent1": 4,
    "recent7": 4,
    "age": 1,
-   "pv": 0
+   "pv": 32
   },
   {
    "key": "n16ec9f8f8d3f",
@@ -545,7 +551,7 @@
    "recent1": 2,
    "recent7": 3,
    "age": 2,
-   "pv": 18
+   "pv": 29
   },
   {
    "key": "neb68b64df7e7",
@@ -561,7 +567,7 @@
    "recent1": 1,
    "recent7": 4,
    "age": 5,
-   "pv": 33
+   "pv": 37
   },
   {
    "key": "n1a4bdaaeba89",
@@ -577,7 +583,7 @@
    "recent1": 2,
    "recent7": 6,
    "age": 8,
-   "pv": 31
+   "pv": 33
   },
   {
    "key": "ne84c0939f11f",
@@ -593,7 +599,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 9,
-   "pv": 27
+   "pv": 29
   },
   {
    "key": "n8fd63959b116",
@@ -689,7 +695,7 @@
    "recent1": 1,
    "recent7": 1,
    "age": 25,
-   "pv": 40
+   "pv": 41
   },
   {
    "key": "nb90d8040a46c",
@@ -705,7 +711,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 27,
-   "pv": 43
+   "pv": 44
   },
   {
    "key": "n14c31ed7fd48",
@@ -785,7 +791,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 40,
-   "pv": 72
+   "pv": 73
   },
   {
    "key": "nf587fef19f5b",
@@ -801,7 +807,7 @@
    "recent1": 0,
    "recent7": 1,
    "age": 41,
-   "pv": 107
+   "pv": 108
   },
   {
    "key": "n9452b4a6f704",
@@ -913,7 +919,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 57,
-   "pv": 59
+   "pv": 63
   },
   {
    "key": "n03b568430974",
