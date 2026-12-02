@@ -13,13 +13,13 @@
    "days": 1
   }
  ],
- "updated": "2026-12-01 13:52",
- "followers_now": 50,
- "following_now": 98,
+ "updated": "2026-12-02 21:35",
+ "followers_now": 49,
+ "following_now": 101,
  "followers_diff": -1,
  "likes_total": 174,
  "likes_today": 0,
- "likes_7d": 25,
+ "likes_7d": 22,
  "notes_count": 27,
  "followers": [
   {
@@ -225,6 +225,11 @@
   {
    "date": "2026-12-01",
    "v": 50,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-02",
+   "v": 49,
    "src": "daily"
   }
  ],
@@ -533,6 +538,11 @@
    "date": "2026-12-01",
    "v": 0,
    "cum": 174
+  },
+  {
+   "date": "2026-12-02",
+   "v": 0,
+   "cum": 174
   }
  ],
  "articles": [
@@ -549,7 +559,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 2,
+   "age": 3,
    "pv": 34
   },
   {
@@ -563,9 +573,9 @@
    "likes": 4,
    "comments": 0,
    "first7": 4,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 4,
-   "age": 3,
+   "age": 4,
    "pv": 32
   },
   {
@@ -579,9 +589,9 @@
    "likes": 4,
    "comments": 0,
    "first7": 4,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 4,
-   "age": 6,
+   "age": 7,
    "pv": 37
   },
   {
@@ -596,8 +606,8 @@
    "comments": 0,
    "first7": 13,
    "recent1": 0,
-   "recent7": 6,
-   "age": 9,
+   "recent7": 5,
+   "age": 10,
    "pv": 33
   },
   {
@@ -611,9 +621,9 @@
    "likes": 4,
    "comments": 2,
    "first7": 3,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 10,
+   "age": 11,
    "pv": 29
   },
   {
@@ -627,9 +637,9 @@
    "likes": 12,
    "comments": 6,
    "first7": 9,
-   "recent1": 1,
-   "recent7": 2,
-   "age": 16,
+   "recent1": 0,
+   "recent7": 1,
+   "age": 17,
    "pv": 55
   },
   {
@@ -645,7 +655,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 1,
-   "age": 19,
+   "age": 20,
    "pv": 29
   },
   {
@@ -660,8 +670,8 @@
    "comments": 0,
    "first7": 5,
    "recent1": 0,
-   "recent7": 1,
-   "age": 20,
+   "recent7": 0,
+   "age": 21,
    "pv": 53
   },
   {
@@ -677,7 +687,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 23,
+   "age": 24,
    "pv": 45
   },
   {
@@ -693,7 +703,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": 39
   },
   {
@@ -709,7 +719,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 1,
-   "age": 26,
+   "age": 27,
    "pv": 41
   },
   {
@@ -725,7 +735,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 44
   },
   {
@@ -741,7 +751,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 31
   },
   {
@@ -757,7 +767,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 33,
    "pv": 35
   },
   {
@@ -773,7 +783,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 41
   },
   {
@@ -789,7 +799,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": 58
   },
   {
@@ -805,7 +815,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 41,
+   "age": 42,
    "pv": 73
   },
   {
@@ -821,7 +831,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 42,
+   "age": 43,
    "pv": 108
   },
   {
@@ -837,7 +847,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 36
   },
   {
@@ -853,7 +863,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 48,
+   "age": 49,
    "pv": 33
   },
   {
@@ -869,7 +879,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 55,
    "pv": 27
   },
   {
@@ -885,7 +895,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 119
   },
   {
@@ -901,7 +911,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 40
   },
   {
@@ -917,7 +927,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 38
   },
   {
@@ -933,7 +943,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 63
   },
   {
@@ -949,7 +959,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 39
   },
   {
@@ -965,7 +975,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 58
   }
  ],
@@ -984,9 +994,9 @@
   },
   {
    "k": "水",
-   "n": 6,
-   "mean": 6.5,
-   "median": 5.0
+   "n": 7,
+   "mean": 6.1,
+   "median": 5
   },
   {
    "k": "木",
@@ -1034,9 +1044,9 @@
   },
   {
    "k": "18-23時",
-   "n": 14,
-   "mean": 4.6,
-   "median": 3.0
+   "n": 15,
+   "mean": 4.5,
+   "median": 3
   }
  ],
  "by_cat": [
@@ -1048,9 +1058,9 @@
   },
   {
    "k": "創作全般",
-   "n": 5,
+   "n": 6,
    "mean": 4.0,
-   "median": 4
+   "median": 4.0
   },
   {
    "k": "科学・テクノロジー",
@@ -1074,9 +1084,9 @@
   },
   {
    "k": "8個以上",
-   "n": 15,
-   "mean": 5.1,
-   "median": 3
+   "n": 16,
+   "mean": 5.0,
+   "median": 3.5
   }
  ],
  "weekly_posts": [

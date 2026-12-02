@@ -685,5 +685,234 @@
     ]
    }
   }
+ },
+ {
+  "date": "2026-12-02",
+  "time": "21:36",
+  "games": {
+   "chumon-kikimasen": {
+    "views": 116,
+    "ratings": 0,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "出した皿",
+      "n": 25,
+      "users": 1,
+      "top": 24.0
+     }
+    ]
+   },
+   "ippitsu": {
+    "views": 263,
+    "ratings": 0,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "五面の合計筆数",
+      "n": 1,
+      "users": 1,
+      "top": 107.0
+     },
+     {
+      "no": 2,
+      "title": "一筆で斬った最多数",
+      "n": 8,
+      "users": 3,
+      "top": 11.0
+     }
+    ]
+   },
+   "kirameki-janhime": {
+    "views": 517,
+    "ratings": 0,
+    "comments": 0,
+    "boards": []
+   },
+   "kokoro-no-kyori": {
+    "views": 285,
+    "ratings": 0,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "達成率",
+      "n": 5,
+      "users": 2,
+      "top": 55.0
+     }
+    ]
+   },
+   "koto-musubi": {
+    "views": 1839,
+    "ratings": 6,
+    "comments": 10,
+    "boards": [
+     {
+      "no": 1,
+      "title": "旋律の少なさ",
+      "n": 13,
+      "users": 11,
+      "top": 87.0
+     }
+    ]
+   },
+   "koto-musubi-2": {
+    "views": 906,
+    "ratings": 1,
+    "comments": 2,
+    "boards": [
+     {
+      "no": 1,
+      "title": "旋律の少なさ",
+      "n": 5,
+      "users": 4,
+      "top": 322.0
+     }
+    ]
+   },
+   "koto-musubi-3": {
+    "views": 205,
+    "ratings": 0,
+    "comments": 2,
+    "boards": [
+     {
+      "no": 1,
+      "title": "旋律の少なさ",
+      "n": 2,
+      "users": 2,
+      "top": 324.0
+     }
+    ]
+   },
+   "machigai-nashi": {
+    "views": 919,
+    "ratings": 3,
+    "comments": 2,
+    "boards": [
+     {
+      "no": 1,
+      "title": "客室・初級の最長連続",
+      "n": 30,
+      "users": 27,
+      "top": 71.0
+     },
+     {
+      "no": 2,
+      "title": "蔵・上級の最長連続",
+      "n": 2,
+      "users": 2,
+      "top": 32.0
+     }
+    ]
+   },
+   "midnight-escape": {
+    "views": 748,
+    "ratings": 1,
+    "comments": 7,
+    "boards": [
+     {
+      "no": 1,
+      "title": "到達距離",
+      "n": 21,
+      "users": 19,
+      "top": 3434.0
+     },
+     {
+      "no": 2,
+      "title": "検問突破数",
+      "n": 14,
+      "users": 12,
+      "top": 3.0
+     }
+    ]
+   },
+   "midnight-local": {
+    "views": 1469,
+    "ratings": 2,
+    "comments": 2,
+    "boards": [
+     {
+      "no": 1,
+      "title": "到達距離",
+      "n": 35,
+      "users": 16,
+      "top": 12900.0
+     },
+     {
+      "no": 2,
+      "title": "停車駅数",
+      "n": 35,
+      "users": 8,
+      "top": 37.0
+     }
+    ]
+   },
+   "midnight-round": {
+    "views": 708,
+    "ratings": 0,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "配達数",
+      "n": 10,
+      "users": 9,
+      "top": 24.0
+     },
+     {
+      "no": 2,
+      "title": "到達距離",
+      "n": 10,
+      "users": 9,
+      "top": 2296.0
+     }
+    ]
+   },
+   "tairyo-sukui": {
+    "views": 713,
+    "ratings": 0,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "夜店の点",
+      "n": 10,
+      "users": 9,
+      "top": 13195.0
+     },
+     {
+      "no": 2,
+      "title": "一網の匹数",
+      "n": 10,
+      "users": 9,
+      "top": 28.0
+     }
+    ]
+   },
+   "yoji-hayaoshi": {
+    "views": 598,
+    "ratings": 1,
+    "comments": 0,
+    "boards": [
+     {
+      "no": 1,
+      "title": "早押し",
+      "n": 19,
+      "users": 15,
+      "top": 32.0
+     },
+     {
+      "no": 2,
+      "title": "点",
+      "n": 3,
+      "users": 3,
+      "top": 13200.0
+     }
+    ]
+   }
+  }
  }
 ]
