@@ -18,14 +18,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-02 21:35",
+ "updated": "2026-12-04 01:46",
  "followers_now": 49,
- "following_now": 101,
- "followers_diff": -1,
- "likes_total": 174,
- "likes_today": 0,
- "likes_7d": 22,
- "notes_count": 27,
+ "following_now": 107,
+ "followers_diff": 0,
+ "likes_total": 180,
+ "likes_today": 1,
+ "likes_7d": 25,
+ "notes_count": 28,
  "followers": [
   {
    "date": "2026-10-07",
@@ -234,6 +234,11 @@
   },
   {
    "date": "2026-12-02",
+   "v": 49,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-04",
    "v": 49,
    "src": "daily"
   }
@@ -548,9 +553,35 @@
    "date": "2026-12-02",
    "v": 0,
    "cum": 174
+  },
+  {
+   "date": "2026-12-03",
+   "v": 5,
+   "cum": 179
+  },
+  {
+   "date": "2026-12-04",
+   "v": 1,
+   "cum": 180
   }
  ],
  "articles": [
+  {
+   "key": "n11a9878bd754",
+   "title": "朝6時に作り始めたクイズを、夜9時に公開しました ―― 2択の『家計どっち』",
+   "published": "2026-12-03 21:43",
+   "wd": "木",
+   "hour": 21,
+   "cat": "DIY・ものづくり",
+   "tags": 10,
+   "likes": 1,
+   "comments": 0,
+   "first7": 1,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "n31eff77736dd",
    "title": "『注文は聞きません』の体験版を公開しました ―― 言葉を3つ留めて、24皿から一皿を出す",
@@ -559,12 +590,12 @@
    "hour": 10,
    "cat": "創作全般",
    "tags": 10,
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
-   "first7": 4,
-   "recent1": 0,
-   "recent7": 4,
-   "age": 3,
+   "first7": 5,
+   "recent1": 1,
+   "recent7": 5,
+   "age": 5,
    "pv": 36
   },
   {
@@ -575,12 +606,12 @@
    "hour": 21,
    "cat": "詩(推定)",
    "tags": 8,
-   "likes": 4,
+   "likes": 6,
    "comments": 0,
-   "first7": 4,
-   "recent1": 0,
-   "recent7": 4,
-   "age": 4,
+   "first7": 6,
+   "recent1": 2,
+   "recent7": 6,
+   "age": 6,
    "pv": 32
   },
   {
@@ -595,8 +626,8 @@
    "comments": 0,
    "first7": 4,
    "recent1": 0,
-   "recent7": 4,
-   "age": 7,
+   "recent7": 3,
+   "age": 9,
    "pv": 37
   },
   {
@@ -611,8 +642,8 @@
    "comments": 0,
    "first7": 13,
    "recent1": 0,
-   "recent7": 5,
-   "age": 10,
+   "recent7": 4,
+   "age": 12,
    "pv": 34
   },
   {
@@ -628,7 +659,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 1,
-   "age": 11,
+   "age": 13,
    "pv": 29
   },
   {
@@ -644,7 +675,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 17,
+   "age": 19,
    "pv": 55
   },
   {
@@ -659,8 +690,8 @@
    "comments": 0,
    "first7": 2,
    "recent1": 0,
-   "recent7": 1,
-   "age": 20,
+   "recent7": 0,
+   "age": 22,
    "pv": 30
   },
   {
@@ -676,7 +707,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 21,
+   "age": 23,
    "pv": 54
   },
   {
@@ -692,7 +723,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 24,
+   "age": 26,
    "pv": 45
   },
   {
@@ -708,7 +739,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 28,
    "pv": 39
   },
   {
@@ -719,12 +750,12 @@
    "hour": 5,
    "cat": "詩(推定)",
    "tags": 8,
-   "likes": 2,
+   "likes": 3,
    "comments": 0,
    "first7": 1,
-   "recent1": 0,
-   "recent7": 1,
-   "age": 27,
+   "recent1": 1,
+   "recent7": 2,
+   "age": 29,
    "pv": 41
   },
   {
@@ -735,12 +766,12 @@
    "hour": 9,
    "cat": "DIY・ものづくり",
    "tags": 7,
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
    "first7": 7,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 29,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 31,
    "pv": 44
   },
   {
@@ -756,7 +787,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 34,
    "pv": 31
   },
   {
@@ -772,7 +803,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 33,
+   "age": 35,
    "pv": 35
   },
   {
@@ -788,7 +819,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 37,
    "pv": 41
   },
   {
@@ -804,7 +835,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 41,
    "pv": 58
   },
   {
@@ -820,7 +851,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 42,
+   "age": 44,
    "pv": 73
   },
   {
@@ -836,7 +867,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 43,
+   "age": 45,
    "pv": 108
   },
   {
@@ -852,7 +883,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 49,
    "pv": 36
   },
   {
@@ -868,7 +899,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 51,
    "pv": 33
   },
   {
@@ -884,7 +915,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 57,
    "pv": 27
   },
   {
@@ -900,7 +931,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 58,
    "pv": 119
   },
   {
@@ -916,7 +947,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 58,
    "pv": 40
   },
   {
@@ -932,7 +963,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 60,
    "pv": 38
   },
   {
@@ -948,7 +979,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 59,
+   "age": 61,
    "pv": 63
   },
   {
@@ -964,7 +995,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 63,
    "pv": 39
   },
   {
@@ -980,7 +1011,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 63,
    "pv": 58
   }
  ],
@@ -1130,6 +1161,10 @@
   {
    "week": "2026-11-23",
    "n": 3
+  },
+  {
+   "week": "2026-11-30",
+   "n": 1
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
