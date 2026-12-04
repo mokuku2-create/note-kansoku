@@ -23,14 +23,14 @@
    "days": 2
   }
  ],
- "updated": "2026-12-04 01:46",
+ "updated": "2026-12-05 07:06",
  "followers_now": 49,
- "following_now": 107,
+ "following_now": 112,
  "followers_diff": 0,
- "likes_total": 180,
- "likes_today": 1,
- "likes_7d": 25,
- "notes_count": 28,
+ "likes_total": 187,
+ "likes_today": 0,
+ "likes_7d": 26,
+ "notes_count": 29,
  "followers": [
   {
    "date": "2026-10-07",
@@ -244,6 +244,11 @@
   },
   {
    "date": "2026-12-04",
+   "v": 49,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-05",
    "v": 49,
    "src": "daily"
   }
@@ -566,11 +571,32 @@
   },
   {
    "date": "2026-12-04",
-   "v": 1,
-   "cum": 180
+   "v": 8,
+   "cum": 187
+  },
+  {
+   "date": "2026-12-05",
+   "v": 0,
+   "cum": 187
   }
  ],
  "articles": [
+  {
+   "key": "n81822a5ef6aa",
+   "title": "「いろはにほへと ちりぬるを」――いろは歌を、字の速さで読む｜詩景 第5回",
+   "published": "2026-12-04 21:50",
+   "wd": "金",
+   "hour": 21,
+   "cat": "番号63",
+   "tags": 8,
+   "likes": 2,
+   "comments": 0,
+   "first7": 2,
+   "recent1": 2,
+   "recent7": 2,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "n11a9878bd754",
    "title": "朝6時に作り始めたクイズを、夜9時に公開しました ―― 2択の『家計どっち』",
@@ -579,12 +605,12 @@
    "hour": 21,
    "cat": "DIY・ものづくり",
    "tags": 10,
-   "likes": 1,
+   "likes": 3,
    "comments": 0,
-   "first7": 1,
-   "recent1": 1,
-   "recent7": 1,
-   "age": 1,
+   "first7": 3,
+   "recent1": 3,
+   "recent7": 3,
+   "age": 2,
    "pv": 15
   },
   {
@@ -595,12 +621,12 @@
    "hour": 10,
    "cat": "創作全般",
    "tags": 10,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
-   "first7": 5,
+   "first7": 6,
    "recent1": 1,
-   "recent7": 5,
-   "age": 5,
+   "recent7": 6,
+   "age": 6,
    "pv": 43
   },
   {
@@ -614,9 +640,9 @@
    "likes": 6,
    "comments": 0,
    "first7": 6,
-   "recent1": 2,
-   "recent7": 6,
-   "age": 6,
+   "recent1": 0,
+   "recent7": 5,
+   "age": 7,
    "pv": 36
   },
   {
@@ -631,8 +657,8 @@
    "comments": 0,
    "first7": 4,
    "recent1": 0,
-   "recent7": 3,
-   "age": 9,
+   "recent7": 1,
+   "age": 10,
    "pv": 41
   },
   {
@@ -647,8 +673,8 @@
    "comments": 0,
    "first7": 13,
    "recent1": 0,
-   "recent7": 4,
-   "age": 12,
+   "recent7": 2,
+   "age": 13,
    "pv": 36
   },
   {
@@ -664,7 +690,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 1,
-   "age": 13,
+   "age": 14,
    "pv": 31
   },
   {
@@ -680,7 +706,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 19,
+   "age": 20,
    "pv": 55
   },
   {
@@ -696,7 +722,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 22,
+   "age": 23,
    "pv": 31
   },
   {
@@ -712,7 +738,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 23,
+   "age": 24,
    "pv": 54
   },
   {
@@ -728,7 +754,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 27,
    "pv": 45
   },
   {
@@ -744,7 +770,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 39
   },
   {
@@ -758,9 +784,9 @@
    "likes": 3,
    "comments": 0,
    "first7": 1,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 2,
-   "age": 29,
+   "age": 30,
    "pv": 43
   },
   {
@@ -771,12 +797,12 @@
    "hour": 9,
    "cat": "DIY・ものづくり",
    "tags": 7,
-   "likes": 8,
+   "likes": 9,
    "comments": 0,
    "first7": 7,
    "recent1": 1,
-   "recent7": 1,
-   "age": 31,
+   "recent7": 2,
+   "age": 32,
    "pv": 48
   },
   {
@@ -792,7 +818,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 31
   },
   {
@@ -808,7 +834,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 35
   },
   {
@@ -824,7 +850,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 37,
+   "age": 38,
    "pv": 41
   },
   {
@@ -835,12 +861,12 @@
    "hour": 14,
    "cat": "DIY・ものづくり",
    "tags": 7,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
    "first7": 4,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 41,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 42,
    "pv": 58
   },
   {
@@ -856,7 +882,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 73
   },
   {
@@ -871,8 +897,8 @@
    "comments": 0,
    "first7": 9,
    "recent1": 0,
-   "recent7": 1,
-   "age": 45,
+   "recent7": 0,
+   "age": 46,
    "pv": 108
   },
   {
@@ -888,7 +914,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 36
   },
   {
@@ -904,7 +930,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": 33
   },
   {
@@ -920,7 +946,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 27
   },
   {
@@ -936,7 +962,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 119
   },
   {
@@ -952,7 +978,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 40
   },
   {
@@ -968,7 +994,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 38
   },
   {
@@ -984,7 +1010,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 62,
    "pv": 64
   },
   {
@@ -1000,7 +1026,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 39
   },
   {
@@ -1016,7 +1042,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 58
   }
  ],
@@ -1053,9 +1079,9 @@
   },
   {
    "k": "土",
-   "n": 3,
+   "n": 4,
    "mean": 6.0,
-   "median": 4
+   "median": 5.0
   },
   {
    "k": "日",
@@ -1085,9 +1111,9 @@
   },
   {
    "k": "18-23時",
-   "n": 15,
-   "mean": 4.5,
-   "median": 3
+   "n": 16,
+   "mean": 4.6,
+   "median": 3.5
   }
  ],
  "by_cat": [
@@ -1111,9 +1137,9 @@
   },
   {
    "k": "詩(推定)",
-   "n": 3,
-   "mean": 2.0,
-   "median": 2
+   "n": 4,
+   "mean": 3.0,
+   "median": 2.5
   }
  ],
  "by_tags": [
@@ -1125,9 +1151,9 @@
   },
   {
    "k": "8個以上",
-   "n": 16,
-   "mean": 5.0,
-   "median": 3.5
+   "n": 17,
+   "mean": 5.1,
+   "median": 4
   }
  ],
  "weekly_posts": [
@@ -1169,7 +1195,7 @@
   },
   {
    "week": "2026-11-30",
-   "n": 1
+   "n": 2
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
