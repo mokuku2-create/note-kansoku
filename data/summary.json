@@ -38,13 +38,13 @@
    "days": 1
   }
  ],
- "updated": "2026-12-09 09:54",
- "followers_now": 53,
- "following_now": 119,
+ "updated": "2026-12-10 14:11",
+ "followers_now": 54,
+ "following_now": 122,
  "followers_diff": 1,
- "likes_total": 195,
- "likes_today": 0,
- "likes_7d": 21,
+ "likes_total": 202,
+ "likes_today": 2,
+ "likes_7d": 23,
  "notes_count": 29,
  "followers": [
   {
@@ -285,6 +285,11 @@
   {
    "date": "2026-12-09",
    "v": 53,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-10",
+   "v": 54,
    "src": "daily"
   }
  ],
@@ -631,8 +636,13 @@
   },
   {
    "date": "2026-12-09",
-   "v": 0,
-   "cum": 195
+   "v": 5,
+   "cum": 200
+  },
+  {
+   "date": "2026-12-10",
+   "v": 2,
+   "cum": 202
   }
  ],
  "articles": [
@@ -644,12 +654,12 @@
    "hour": 21,
    "cat": "番号63",
    "tags": 8,
-   "likes": 6,
+   "likes": 8,
    "comments": 0,
-   "first7": 6,
-   "recent1": 0,
-   "recent7": 6,
-   "age": 5,
+   "first7": 8,
+   "recent1": 2,
+   "recent7": 8,
+   "age": 6,
    "pv": null
   },
   {
@@ -663,9 +673,9 @@
    "likes": 5,
    "comments": 0,
    "first7": 5,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 5,
-   "age": 6,
+   "age": 7,
    "pv": null
   },
   {
@@ -680,8 +690,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 2,
-   "age": 10,
+   "recent7": 1,
+   "age": 11,
    "pv": 46
   },
   {
@@ -696,8 +706,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 2,
-   "age": 11,
+   "recent7": 0,
+   "age": 12,
    "pv": null
   },
   {
@@ -713,7 +723,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 14,
+   "age": 15,
    "pv": null
   },
   {
@@ -724,12 +734,12 @@
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 9,
-   "likes": 16,
+   "likes": 17,
    "comments": 0,
    "first7": 13,
-   "recent1": 0,
-   "recent7": 1,
-   "age": 17,
+   "recent1": 1,
+   "recent7": 2,
+   "age": 18,
    "pv": null
   },
   {
@@ -745,7 +755,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 18,
+   "age": 19,
    "pv": null
   },
   {
@@ -761,7 +771,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 24,
+   "age": 25,
    "pv": 55
   },
   {
@@ -777,7 +787,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 27,
+   "age": 28,
    "pv": null
   },
   {
@@ -793,7 +803,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 54
   },
   {
@@ -809,7 +819,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 46
   },
   {
@@ -825,7 +835,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 33,
+   "age": 34,
    "pv": null
   },
   {
@@ -840,8 +850,8 @@
    "comments": 0,
    "first7": 1,
    "recent1": 0,
-   "recent7": 1,
-   "age": 34,
+   "recent7": 0,
+   "age": 35,
    "pv": 44
   },
   {
@@ -852,12 +862,12 @@
    "hour": 9,
    "cat": "DIY・ものづくり",
    "tags": 7,
-   "likes": 9,
+   "likes": 10,
    "comments": 0,
    "first7": 7,
-   "recent1": 0,
+   "recent1": 1,
    "recent7": 2,
-   "age": 36,
+   "age": 37,
    "pv": 58
   },
   {
@@ -873,7 +883,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 40,
    "pv": null
   },
   {
@@ -889,7 +899,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 1,
-   "age": 40,
+   "age": 41,
    "pv": null
   },
   {
@@ -905,7 +915,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 42,
+   "age": 43,
    "pv": null
   },
   {
@@ -921,7 +931,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 1,
-   "age": 46,
+   "age": 47,
    "pv": 59
   },
   {
@@ -932,12 +942,12 @@
    "hour": 23,
    "cat": "DIY・ものづくり",
    "tags": 8,
-   "likes": 6,
+   "likes": 7,
    "comments": 0,
    "first7": 5,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 49,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 50,
    "pv": 74
   },
   {
@@ -953,7 +963,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": 110
   },
   {
@@ -969,7 +979,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 55,
    "pv": null
   },
   {
@@ -985,7 +995,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": null
   },
   {
@@ -1001,7 +1011,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 62,
+   "age": 63,
    "pv": null
   },
   {
@@ -1012,12 +1022,12 @@
    "hour": 22,
    "cat": "DIY・ものづくり",
    "tags": 8,
-   "likes": 30,
+   "likes": 31,
    "comments": 2,
    "first7": 14,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 63,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 64,
    "pv": 119
   },
   {
@@ -1033,7 +1043,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": null
   },
   {
@@ -1044,12 +1054,12 @@
    "hour": 21,
    "cat": "DIY・ものづくり",
    "tags": 8,
-   "likes": 3,
+   "likes": 4,
    "comments": 0,
    "first7": 3,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 65,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 66,
    "pv": null
   },
   {
@@ -1065,7 +1075,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 67
   },
   {
@@ -1081,7 +1091,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 68,
+   "age": 69,
    "pv": null
   },
   {
@@ -1097,7 +1107,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 68,
+   "age": 69,
    "pv": 58
   }
  ],
@@ -1122,9 +1132,9 @@
   },
   {
    "k": "木",
-   "n": 3,
-   "mean": 2.3,
-   "median": 2
+   "n": 4,
+   "mean": 3.0,
+   "median": 3.0
   },
   {
    "k": "金",
@@ -1166,17 +1176,17 @@
   },
   {
    "k": "18-23時",
-   "n": 16,
+   "n": 17,
    "mean": 4.6,
-   "median": 3.5
+   "median": 4
   }
  ],
  "by_cat": [
   {
    "k": "DIY・ものづくり",
-   "n": 15,
-   "mean": 6.3,
-   "median": 5
+   "n": 16,
+   "mean": 6.2,
+   "median": 5.0
   },
   {
    "k": "創作全般",
@@ -1206,9 +1216,9 @@
   },
   {
    "k": "8個以上",
-   "n": 18,
+   "n": 19,
    "mean": 5.1,
-   "median": 4.0
+   "median": 4
   }
  ],
  "weekly_posts": [
