@@ -43,13 +43,13 @@
    "days": 1
   }
  ],
- "updated": "2026-12-10 14:11",
- "followers_now": 54,
- "following_now": 122,
- "followers_diff": 1,
- "likes_total": 202,
+ "updated": "2026-12-11 16:14",
+ "followers_now": 56,
+ "following_now": 125,
+ "followers_diff": 2,
+ "likes_total": 206,
  "likes_today": 2,
- "likes_7d": 23,
+ "likes_7d": 19,
  "notes_count": 29,
  "followers": [
   {
@@ -295,6 +295,11 @@
   {
    "date": "2026-12-10",
    "v": 54,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-11",
+   "v": 56,
    "src": "daily"
   }
  ],
@@ -646,8 +651,13 @@
   },
   {
    "date": "2026-12-10",
+   "v": 4,
+   "cum": 204
+  },
+  {
+   "date": "2026-12-11",
    "v": 2,
-   "cum": 202
+   "cum": 206
   }
  ],
  "articles": [
@@ -659,12 +669,12 @@
    "hour": 21,
    "cat": "番号63",
    "tags": 8,
-   "likes": 8,
+   "likes": 9,
    "comments": 0,
-   "first7": 8,
-   "recent1": 2,
-   "recent7": 8,
-   "age": 6,
+   "first7": 9,
+   "recent1": 1,
+   "recent7": 7,
+   "age": 7,
    "pv": 30
   },
   {
@@ -675,12 +685,12 @@
    "hour": 21,
    "cat": "DIY・ものづくり",
    "tags": 10,
-   "likes": 5,
+   "likes": 7,
    "comments": 0,
    "first7": 5,
-   "recent1": 0,
-   "recent7": 5,
-   "age": 7,
+   "recent1": 2,
+   "recent7": 4,
+   "age": 8,
    "pv": 25
   },
   {
@@ -695,8 +705,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 1,
-   "age": 11,
+   "recent7": 0,
+   "age": 12,
    "pv": 46
   },
   {
@@ -712,7 +722,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 12,
+   "age": 13,
    "pv": 41
   },
   {
@@ -728,7 +738,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 15,
+   "age": 16,
    "pv": 42
   },
   {
@@ -739,12 +749,12 @@
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 9,
-   "likes": 17,
+   "likes": 18,
    "comments": 0,
    "first7": 13,
    "recent1": 1,
-   "recent7": 2,
-   "age": 18,
+   "recent7": 3,
+   "age": 19,
    "pv": 40
   },
   {
@@ -760,7 +770,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 19,
+   "age": 20,
    "pv": 32
   },
   {
@@ -776,7 +786,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": 55
   },
   {
@@ -792,7 +802,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 31
   },
   {
@@ -808,7 +818,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 29,
+   "age": 30,
    "pv": 54
   },
   {
@@ -824,7 +834,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 33,
    "pv": 46
   },
   {
@@ -840,7 +850,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 39
   },
   {
@@ -856,7 +866,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 45
   },
   {
@@ -871,8 +881,8 @@
    "comments": 0,
    "first7": 7,
    "recent1": 1,
-   "recent7": 2,
-   "age": 37,
+   "recent7": 1,
+   "age": 38,
    "pv": 58
   },
   {
@@ -888,7 +898,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 40,
+   "age": 41,
    "pv": 31
   },
   {
@@ -904,7 +914,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 1,
-   "age": 41,
+   "age": 42,
    "pv": 35
   },
   {
@@ -920,7 +930,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 43,
+   "age": 44,
    "pv": 41
   },
   {
@@ -935,8 +945,8 @@
    "comments": 0,
    "first7": 4,
    "recent1": 0,
-   "recent7": 1,
-   "age": 47,
+   "recent7": 0,
+   "age": 48,
    "pv": 59
   },
   {
@@ -952,7 +962,7 @@
    "first7": 5,
    "recent1": 1,
    "recent7": 1,
-   "age": 50,
+   "age": 51,
    "pv": 74
   },
   {
@@ -968,7 +978,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": 110
   },
   {
@@ -984,7 +994,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 36
   },
   {
@@ -1000,7 +1010,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 34
   },
   {
@@ -1016,7 +1026,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 27
   },
   {
@@ -1030,9 +1040,9 @@
    "likes": 31,
    "comments": 2,
    "first7": 14,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 64,
+   "age": 65,
    "pv": 121
   },
   {
@@ -1048,7 +1058,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 64,
+   "age": 65,
    "pv": 40
   },
   {
@@ -1062,9 +1072,9 @@
    "likes": 4,
    "comments": 0,
    "first7": 3,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 66,
+   "age": 67,
    "pv": 39
   },
   {
@@ -1080,7 +1090,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 68,
    "pv": 67
   },
   {
@@ -1096,7 +1106,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": 39
   },
   {
@@ -1112,7 +1122,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": 58
   }
  ],
@@ -1143,9 +1153,9 @@
   },
   {
    "k": "金",
-   "n": 5,
-   "mean": 1.6,
-   "median": 1
+   "n": 6,
+   "mean": 2.8,
+   "median": 1.5
   },
   {
    "k": "土",
@@ -1181,9 +1191,9 @@
   },
   {
    "k": "18-23時",
-   "n": 17,
-   "mean": 4.6,
-   "median": 4
+   "n": 18,
+   "mean": 4.9,
+   "median": 4.0
   }
  ],
  "by_cat": [
@@ -1198,6 +1208,12 @@
    "n": 7,
    "mean": 4.3,
    "median": 4
+  },
+  {
+   "k": "番号63",
+   "n": 1,
+   "mean": 9.0,
+   "median": 9
   },
   {
    "k": "科学・テクノロジー",
@@ -1221,9 +1237,9 @@
   },
   {
    "k": "8個以上",
-   "n": 19,
-   "mean": 5.1,
-   "median": 4
+   "n": 20,
+   "mean": 5.3,
+   "median": 4.5
   }
  ],
  "weekly_posts": [
