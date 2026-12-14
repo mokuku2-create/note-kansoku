@@ -63,14 +63,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-13 14:41",
- "followers_now": 58,
- "following_now": 128,
- "followers_diff": 2,
- "likes_total": 208,
- "likes_today": 0,
+ "updated": "2026-12-14 14:14",
+ "followers_now": 61,
+ "following_now": 133,
+ "followers_diff": 3,
+ "likes_total": 210,
+ "likes_today": 1,
  "likes_7d": 16,
- "notes_count": 29,
+ "notes_count": 31,
  "followers": [
   {
    "date": "2026-10-07",
@@ -330,6 +330,11 @@
   {
    "date": "2026-12-13",
    "v": 58,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-14",
+   "v": 61,
    "src": "daily"
   }
  ],
@@ -696,11 +701,48 @@
   },
   {
    "date": "2026-12-13",
-   "v": 0,
-   "cum": 208
+   "v": 1,
+   "cum": 209
+  },
+  {
+   "date": "2026-12-14",
+   "v": 1,
+   "cum": 210
   }
  ],
  "articles": [
+  {
+   "key": "n841c9c9c8421",
+   "title": "「僕の前に道はない」――高村光太郎「道程」を、雪を踏む足音で読む｜詩景 第6回",
+   "published": "2026-12-13 20:49",
+   "wd": "日",
+   "hour": 20,
+   "cat": "創作全般",
+   "tags": 8,
+   "likes": 1,
+   "comments": 0,
+   "first7": 1,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 1,
+   "pv": 3
+  },
+  {
+   "key": "n171ee5111016",
+   "title": "看板は作ってしまった｜みやした弁当 日替わりニュース 第1話",
+   "published": "2026-12-13 17:03",
+   "wd": "日",
+   "hour": 17,
+   "cat": "創作全般",
+   "tags": 7,
+   "likes": 1,
+   "comments": 0,
+   "first7": 1,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 1,
+   "pv": 15
+  },
   {
    "key": "n81822a5ef6aa",
    "title": "「いろはにほへと ちりぬるを」――いろは歌を、字の速さで読む｜詩景 第5回",
@@ -713,8 +755,8 @@
    "comments": 0,
    "first7": 9,
    "recent1": 0,
-   "recent7": 5,
-   "age": 9,
+   "recent7": 3,
+   "age": 10,
    "pv": 37
   },
   {
@@ -730,7 +772,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 3,
-   "age": 10,
+   "age": 11,
    "pv": 27
   },
   {
@@ -746,7 +788,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 14,
+   "age": 15,
    "pv": 48
   },
   {
@@ -760,9 +802,9 @@
    "likes": 7,
    "comments": 0,
    "first7": 6,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 15,
+   "age": 16,
    "pv": 44
   },
   {
@@ -776,9 +818,9 @@
    "likes": 5,
    "comments": 0,
    "first7": 4,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 18,
+   "age": 19,
    "pv": 42
   },
   {
@@ -794,7 +836,7 @@
    "first7": 13,
    "recent1": 0,
    "recent7": 2,
-   "age": 21,
+   "age": 22,
    "pv": 41
   },
   {
@@ -810,7 +852,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 22,
+   "age": 23,
    "pv": 32
   },
   {
@@ -826,7 +868,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 55
   },
   {
@@ -842,7 +884,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 33
   },
   {
@@ -858,7 +900,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 33,
    "pv": 54
   },
   {
@@ -874,7 +916,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 46
   },
   {
@@ -890,7 +932,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 37,
+   "age": 38,
    "pv": 39
   },
   {
@@ -906,7 +948,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": 49
   },
   {
@@ -922,7 +964,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 1,
-   "age": 40,
+   "age": 41,
    "pv": 61
   },
   {
@@ -938,7 +980,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 43,
+   "age": 44,
    "pv": 31
   },
   {
@@ -954,7 +996,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 35
   },
   {
@@ -970,7 +1012,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 41
   },
   {
@@ -986,7 +1028,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": 59
   },
   {
@@ -1002,7 +1044,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 1,
-   "age": 53,
+   "age": 54,
    "pv": 75
   },
   {
@@ -1018,7 +1060,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 55,
    "pv": 110
   },
   {
@@ -1034,7 +1076,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 36
   },
   {
@@ -1050,7 +1092,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 34
   },
   {
@@ -1066,7 +1108,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 27
   },
   {
@@ -1082,7 +1124,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 1,
-   "age": 67,
+   "age": 68,
    "pv": 123
   },
   {
@@ -1098,7 +1140,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 68,
    "pv": 40
   },
   {
@@ -1114,7 +1156,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 1,
-   "age": 69,
+   "age": 70,
    "pv": 39
   },
   {
@@ -1130,7 +1172,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 70,
+   "age": 71,
    "pv": 67
   },
   {
@@ -1146,7 +1188,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 72,
+   "age": 73,
    "pv": 39
   },
   {
@@ -1162,7 +1204,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 72,
+   "age": 73,
    "pv": 59
   }
  ],
@@ -1321,6 +1363,10 @@
   },
   {
    "week": "2026-11-30",
+   "n": 2
+  },
+  {
+   "week": "2026-12-07",
    "n": 2
   }
  ],
