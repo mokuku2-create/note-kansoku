@@ -73,14 +73,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-16 16:06",
+ "updated": "2026-12-17 07:16",
  "followers_now": 64,
- "following_now": 140,
- "followers_diff": 2,
- "likes_total": 220,
- "likes_today": 4,
+ "following_now": 143,
+ "followers_diff": 0,
+ "likes_total": 224,
+ "likes_today": 0,
  "likes_7d": 20,
- "notes_count": 31,
+ "notes_count": 32,
  "followers": [
   {
    "date": "2026-10-07",
@@ -354,6 +354,11 @@
   },
   {
    "date": "2026-12-16",
+   "v": 64,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-17",
    "v": 64,
    "src": "daily"
   }
@@ -736,11 +741,32 @@
   },
   {
    "date": "2026-12-16",
-   "v": 4,
-   "cum": 220
+   "v": 8,
+   "cum": 224
+  },
+  {
+   "date": "2026-12-17",
+   "v": 0,
+   "cum": 224
   }
  ],
  "articles": [
+  {
+   "key": "ndd8c5f0279ca",
+   "title": "忘年会は14時から｜みやした弁当 日替わりニュース 第2話",
+   "published": "2026-12-16 19:16",
+   "wd": "水",
+   "hour": 19,
+   "cat": "創作全般",
+   "tags": 7,
+   "likes": 4,
+   "comments": 0,
+   "first7": 4,
+   "recent1": 4,
+   "recent7": 4,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "n841c9c9c8421",
    "title": "「僕の前に道はない」――高村光太郎「道程」を、雪を踏む足音で読む｜詩景 第6回",
@@ -752,9 +778,9 @@
    "likes": 6,
    "comments": 0,
    "first7": 6,
-   "recent1": 4,
+   "recent1": 2,
    "recent7": 6,
-   "age": 3,
+   "age": 4,
    "pv": 16
   },
   {
@@ -770,7 +796,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 1,
-   "age": 3,
+   "age": 4,
    "pv": 22
   },
   {
@@ -784,9 +810,9 @@
    "likes": 10,
    "comments": 0,
    "first7": 9,
-   "recent1": 1,
-   "recent7": 2,
-   "age": 12,
+   "recent1": 0,
+   "recent7": 1,
+   "age": 13,
    "pv": 39
   },
   {
@@ -801,8 +827,8 @@
    "comments": 0,
    "first7": 5,
    "recent1": 0,
-   "recent7": 2,
-   "age": 13,
+   "recent7": 1,
+   "age": 14,
    "pv": 27
   },
   {
@@ -818,7 +844,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 17,
+   "age": 18,
    "pv": 49
   },
   {
@@ -834,7 +860,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 1,
-   "age": 18,
+   "age": 19,
    "pv": 48
   },
   {
@@ -850,7 +876,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 1,
-   "age": 21,
+   "age": 22,
    "pv": 43
   },
   {
@@ -864,9 +890,9 @@
    "likes": 21,
    "comments": 0,
    "first7": 13,
-   "recent1": 3,
+   "recent1": 1,
    "recent7": 4,
-   "age": 24,
+   "age": 25,
    "pv": 42
   },
   {
@@ -882,7 +908,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": 32
   },
   {
@@ -898,7 +924,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 55
   },
   {
@@ -914,7 +940,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 35
   },
   {
@@ -930,7 +956,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 54
   },
   {
@@ -946,7 +972,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": 46
   },
   {
@@ -962,7 +988,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 40,
+   "age": 41,
    "pv": 39
   },
   {
@@ -978,7 +1004,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 41,
+   "age": 42,
    "pv": 55
   },
   {
@@ -993,8 +1019,8 @@
    "comments": 0,
    "first7": 7,
    "recent1": 0,
-   "recent7": 1,
-   "age": 43,
+   "recent7": 0,
+   "age": 44,
    "pv": 61
   },
   {
@@ -1010,7 +1036,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 31
   },
   {
@@ -1026,7 +1052,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 48,
    "pv": 35
   },
   {
@@ -1042,7 +1068,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 41
   },
   {
@@ -1058,7 +1084,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": 59
   },
   {
@@ -1073,8 +1099,8 @@
    "comments": 0,
    "first7": 5,
    "recent1": 0,
-   "recent7": 1,
-   "age": 56,
+   "recent7": 0,
+   "age": 57,
    "pv": 76
   },
   {
@@ -1090,7 +1116,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 110
   },
   {
@@ -1106,7 +1132,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 62,
    "pv": 36
   },
   {
@@ -1122,7 +1148,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 35
   },
   {
@@ -1138,7 +1164,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": 27
   },
   {
@@ -1154,7 +1180,7 @@
    "first7": 14,
    "recent1": 1,
    "recent7": 1,
-   "age": 70,
+   "age": 71,
    "pv": 124
   },
   {
@@ -1170,7 +1196,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 70,
+   "age": 71,
    "pv": 40
   },
   {
@@ -1186,7 +1212,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 72,
+   "age": 73,
    "pv": 39
   },
   {
@@ -1202,7 +1228,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 73,
+   "age": 74,
    "pv": 70
   },
   {
@@ -1218,7 +1244,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 75,
+   "age": 76,
    "pv": 39
   },
   {
@@ -1234,7 +1260,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 75,
+   "age": 76,
    "pv": 59
   }
  ],
@@ -1398,6 +1424,10 @@
   {
    "week": "2026-12-07",
    "n": 2
+  },
+  {
+   "week": "2026-12-14",
+   "n": 1
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
