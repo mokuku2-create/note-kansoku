@@ -88,14 +88,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-19 04:09",
- "followers_now": 68,
- "following_now": 149,
- "followers_diff": 4,
- "likes_total": 229,
+ "updated": "2026-12-20 03:40",
+ "followers_now": 69,
+ "following_now": 152,
+ "followers_diff": 1,
+ "likes_total": 231,
  "likes_today": 0,
- "likes_7d": 21,
- "notes_count": 32,
+ "likes_7d": 22,
+ "notes_count": 34,
  "followers": [
   {
    "date": "2026-10-07",
@@ -385,6 +385,11 @@
   {
    "date": "2026-12-19",
    "v": 68,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-20",
+   "v": 69,
    "src": "daily"
   }
  ],
@@ -781,11 +786,48 @@
   },
   {
    "date": "2026-12-19",
+   "v": 2,
+   "cum": 231
+  },
+  {
+   "date": "2026-12-20",
    "v": 0,
-   "cum": 229
+   "cum": 231
   }
  ],
  "articles": [
+  {
+   "key": "nfaca2eee0fe8",
+   "title": "新しいシリーズ『シンギュラリティの痕跡』を始めます",
+   "published": "2026-12-20 01:02",
+   "wd": "日",
+   "hour": 1,
+   "cat": "エンタメ",
+   "tags": 2,
+   "likes": 0,
+   "comments": 0,
+   "first7": 0,
+   "recent1": 0,
+   "recent7": 0,
+   "age": 0,
+   "pv": null
+  },
+  {
+   "key": "n5b898fb799cb",
+   "title": "「おうい雲よ」――山村暮鳥「雲」を、春の丘の上で読む｜詩景 第7回",
+   "published": "2026-12-19 08:55",
+   "wd": "土",
+   "hour": 8,
+   "cat": "詩(推定)",
+   "tags": 8,
+   "likes": 2,
+   "comments": 0,
+   "first7": 2,
+   "recent1": 2,
+   "recent7": 2,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "ndd8c5f0279ca",
    "title": "忘年会は14時から｜みやした弁当 日替わりニュース 第2話",
@@ -797,9 +839,9 @@
    "likes": 6,
    "comments": 0,
    "first7": 6,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 6,
-   "age": 3,
+   "age": 4,
    "pv": 38
   },
   {
@@ -815,7 +857,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 6,
-   "age": 6,
+   "age": 7,
    "pv": 32
   },
   {
@@ -830,8 +872,8 @@
    "comments": 0,
    "first7": 1,
    "recent1": 0,
-   "recent7": 1,
-   "age": 6,
+   "recent7": 0,
+   "age": 7,
    "pv": 26
   },
   {
@@ -847,7 +889,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 15,
+   "age": 16,
    "pv": 39
   },
   {
@@ -863,7 +905,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 16,
+   "age": 17,
    "pv": 27
   },
   {
@@ -879,7 +921,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 1,
-   "age": 20,
+   "age": 21,
    "pv": 51
   },
   {
@@ -895,7 +937,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 21,
+   "age": 22,
    "pv": 48
   },
   {
@@ -911,7 +953,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 24,
+   "age": 25,
    "pv": 44
   },
   {
@@ -925,9 +967,9 @@
    "likes": 23,
    "comments": 0,
    "first7": 13,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 5,
-   "age": 27,
+   "age": 28,
    "pv": 44
   },
   {
@@ -943,7 +985,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 32
   },
   {
@@ -959,7 +1001,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 55
   },
   {
@@ -975,7 +1017,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 37,
+   "age": 38,
    "pv": 36
   },
   {
@@ -991,7 +1033,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": 54
   },
   {
@@ -1007,7 +1049,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 41,
+   "age": 42,
    "pv": 46
   },
   {
@@ -1023,7 +1065,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 43,
+   "age": 44,
    "pv": 39
   },
   {
@@ -1039,7 +1081,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 55
   },
   {
@@ -1055,7 +1097,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 62
   },
   {
@@ -1071,7 +1113,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 31
   },
   {
@@ -1087,7 +1129,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": 35
   },
   {
@@ -1103,7 +1145,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 52,
+   "age": 53,
    "pv": 41
   },
   {
@@ -1119,7 +1161,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": 59
   },
   {
@@ -1135,7 +1177,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 59,
+   "age": 60,
    "pv": 78
   },
   {
@@ -1151,7 +1193,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 110
   },
   {
@@ -1167,7 +1209,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 64,
+   "age": 65,
    "pv": 36
   },
   {
@@ -1183,7 +1225,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 35
   },
   {
@@ -1199,7 +1241,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 72,
+   "age": 73,
    "pv": 27
   },
   {
@@ -1215,7 +1257,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 1,
-   "age": 73,
+   "age": 74,
    "pv": 124
   },
   {
@@ -1231,7 +1273,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 73,
+   "age": 74,
    "pv": 40
   },
   {
@@ -1247,7 +1289,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 75,
+   "age": 76,
    "pv": 41
   },
   {
@@ -1263,7 +1305,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 76,
+   "age": 77,
    "pv": 72
   },
   {
@@ -1279,7 +1321,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": 39
   },
   {
@@ -1295,7 +1337,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": 59
   }
  ],
@@ -1338,8 +1380,8 @@
   },
   {
    "k": "日",
-   "n": 5,
-   "mean": 7.2,
+   "n": 7,
+   "mean": 6.1,
    "median": 6
   }
  ],
@@ -1358,15 +1400,15 @@
   },
   {
    "k": "12-17時",
-   "n": 2,
-   "mean": 6.5,
-   "median": 6.5
+   "n": 3,
+   "mean": 4.7,
+   "median": 4
   },
   {
    "k": "18-23時",
-   "n": 18,
+   "n": 19,
    "mean": 4.9,
-   "median": 4.0
+   "median": 4
   }
  ],
  "by_cat": [
@@ -1378,8 +1420,8 @@
   },
   {
    "k": "創作全般",
-   "n": 7,
-   "mean": 4.3,
+   "n": 9,
+   "mean": 4.1,
    "median": 4
   },
   {
@@ -1404,15 +1446,15 @@
  "by_tags": [
   {
    "k": "7個以下",
-   "n": 9,
-   "mean": 5.0,
-   "median": 5
+   "n": 10,
+   "mean": 4.6,
+   "median": 4.5
   },
   {
    "k": "8個以上",
-   "n": 20,
+   "n": 21,
    "mean": 5.3,
-   "median": 4.5
+   "median": 5
   }
  ],
  "weekly_posts": [
@@ -1462,7 +1504,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 1
+   "n": 3
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
