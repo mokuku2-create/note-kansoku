@@ -93,14 +93,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-20 03:40",
- "followers_now": 69,
- "following_now": 152,
- "followers_diff": 1,
- "likes_total": 231,
+ "updated": "2026-12-21 03:43",
+ "followers_now": 72,
+ "following_now": 155,
+ "followers_diff": 3,
+ "likes_total": 240,
  "likes_today": 0,
- "likes_7d": 22,
- "notes_count": 34,
+ "likes_7d": 29,
+ "notes_count": 36,
  "followers": [
   {
    "date": "2026-10-07",
@@ -395,6 +395,11 @@
   {
    "date": "2026-12-20",
    "v": 69,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-21",
+   "v": 72,
    "src": "daily"
   }
  ],
@@ -796,11 +801,48 @@
   },
   {
    "date": "2026-12-20",
+   "v": 9,
+   "cum": 240
+  },
+  {
+   "date": "2026-12-21",
    "v": 0,
-   "cum": 231
+   "cum": 240
   }
  ],
  "articles": [
+  {
+   "key": "na2b0e8f82a78",
+   "title": "100人中91人が「かんぱつ」と言う。だから「正解」と言わない2択を作りました ―― 『世間どっち』",
+   "published": "2026-12-20 18:22",
+   "wd": "日",
+   "hour": 18,
+   "cat": "創作全般",
+   "tags": 10,
+   "likes": 0,
+   "comments": 0,
+   "first7": 0,
+   "recent1": 0,
+   "recent7": 0,
+   "age": 1,
+   "pv": null
+  },
+  {
+   "key": "n1c5375175373",
+   "title": "誰も謝っていません｜みやした弁当 日替わりニュース 第3話",
+   "published": "2026-12-20 07:55",
+   "wd": "日",
+   "hour": 7,
+   "cat": "創作全般",
+   "tags": 7,
+   "likes": 3,
+   "comments": 0,
+   "first7": 3,
+   "recent1": 3,
+   "recent7": 3,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "nfaca2eee0fe8",
    "title": "新しいシリーズ『シンギュラリティの痕跡』を始めます",
@@ -809,12 +851,12 @@
    "hour": 1,
    "cat": "エンタメ",
    "tags": 2,
-   "likes": 0,
+   "likes": 4,
    "comments": 0,
-   "first7": 0,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 0,
+   "first7": 4,
+   "recent1": 4,
+   "recent7": 4,
+   "age": 1,
    "pv": null
   },
   {
@@ -828,9 +870,9 @@
    "likes": 2,
    "comments": 0,
    "first7": 2,
-   "recent1": 2,
+   "recent1": 0,
    "recent7": 2,
-   "age": 1,
+   "age": 2,
    "pv": null
   },
   {
@@ -846,7 +888,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 6,
-   "age": 4,
+   "age": 5,
    "pv": null
   },
   {
@@ -861,8 +903,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 6,
-   "age": 7,
+   "recent7": 4,
+   "age": 8,
    "pv": null
   },
   {
@@ -878,7 +920,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 7,
+   "age": 8,
    "pv": null
   },
   {
@@ -894,7 +936,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 16,
+   "age": 17,
    "pv": null
   },
   {
@@ -910,7 +952,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 17,
+   "age": 18,
    "pv": null
   },
   {
@@ -926,7 +968,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 1,
-   "age": 21,
+   "age": 22,
    "pv": 51
   },
   {
@@ -942,7 +984,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 22,
+   "age": 23,
    "pv": 49
   },
   {
@@ -958,23 +1000,23 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": null
   },
   {
    "key": "n1a4bdaaeba89",
-   "title": "Yu愉工房の地図 ―― ゲーム12作・アニメ・コードの絵・詩・スタンプ・ものづくり",
+   "title": "Yu愉工房の地図 ―― ゲーム15作・アニメとドラマ・4コマ・コードの絵・詩・スタンプ・ものづくり",
    "published": "2026-11-22 08:55",
    "wd": "日",
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 9,
-   "likes": 23,
+   "likes": 25,
    "comments": 0,
    "first7": 13,
-   "recent1": 0,
-   "recent7": 5,
-   "age": 28,
+   "recent1": 2,
+   "recent7": 7,
+   "age": 29,
    "pv": null
   },
   {
@@ -990,7 +1032,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 29,
+   "age": 30,
    "pv": null
   },
   {
@@ -1006,7 +1048,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 55
   },
   {
@@ -1022,7 +1064,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": null
   },
   {
@@ -1038,7 +1080,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 40,
    "pv": 54
   },
   {
@@ -1054,7 +1096,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 42,
+   "age": 43,
    "pv": null
   },
   {
@@ -1070,7 +1112,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": null
   },
   {
@@ -1086,7 +1128,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 45,
+   "age": 46,
    "pv": 55
   },
   {
@@ -1102,7 +1144,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 48,
    "pv": 64
   },
   {
@@ -1118,7 +1160,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": null
   },
   {
@@ -1134,7 +1176,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": null
   },
   {
@@ -1150,7 +1192,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": null
   },
   {
@@ -1166,7 +1208,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 59
   },
   {
@@ -1182,7 +1224,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 79
   },
   {
@@ -1198,7 +1240,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 62,
    "pv": 110
   },
   {
@@ -1214,7 +1256,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 65,
+   "age": 66,
    "pv": null
   },
   {
@@ -1230,7 +1272,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 68,
    "pv": null
   },
   {
@@ -1246,7 +1288,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 73,
+   "age": 74,
    "pv": null
   },
   {
@@ -1262,7 +1304,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 1,
-   "age": 74,
+   "age": 75,
    "pv": 124
   },
   {
@@ -1278,7 +1320,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 74,
+   "age": 75,
    "pv": null
   },
   {
@@ -1294,7 +1336,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 76,
+   "age": 77,
    "pv": null
   },
   {
@@ -1310,7 +1352,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 77,
+   "age": 78,
    "pv": 74
   },
   {
@@ -1326,7 +1368,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": null
   },
   {
@@ -1342,7 +1384,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": 59
   }
  ],
@@ -1509,7 +1551,7 @@
   },
   {
    "week": "2026-12-14",
-   "n": 3
+   "n": 5
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
