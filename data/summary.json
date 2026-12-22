@@ -103,13 +103,13 @@
    "days": 1
   }
  ],
- "updated": "2026-12-22 07:11",
- "followers_now": 73,
+ "updated": "2026-12-23 05:29",
+ "followers_now": 75,
  "following_now": 155,
- "followers_diff": 1,
- "likes_total": 243,
+ "followers_diff": 2,
+ "likes_total": 244,
  "likes_today": 0,
- "likes_7d": 27,
+ "likes_7d": 20,
  "notes_count": 36,
  "followers": [
   {
@@ -415,6 +415,11 @@
   {
    "date": "2026-12-22",
    "v": 73,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-23",
+   "v": 75,
    "src": "daily"
   }
  ],
@@ -826,8 +831,13 @@
   },
   {
    "date": "2026-12-22",
+   "v": 1,
+   "cum": 244
+  },
+  {
+   "date": "2026-12-23",
    "v": 0,
-   "cum": 243
+   "cum": 244
   }
  ],
  "articles": [
@@ -842,9 +852,9 @@
    "likes": 2,
    "comments": 0,
    "first7": 2,
-   "recent1": 2,
+   "recent1": 0,
    "recent7": 2,
-   "age": 2,
+   "age": 3,
    "pv": null
   },
   {
@@ -860,7 +870,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 2,
+   "age": 3,
    "pv": null
   },
   {
@@ -876,7 +886,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 2,
+   "age": 3,
    "pv": null
   },
   {
@@ -892,7 +902,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 2,
-   "age": 3,
+   "age": 4,
    "pv": null
   },
   {
@@ -907,8 +917,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 6,
-   "age": 6,
+   "recent7": 2,
+   "age": 7,
    "pv": null
   },
   {
@@ -923,8 +933,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 2,
-   "age": 9,
+   "recent7": 0,
+   "age": 10,
    "pv": null
   },
   {
@@ -940,7 +950,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 9,
+   "age": 10,
    "pv": null
   },
   {
@@ -954,9 +964,9 @@
    "likes": 11,
    "comments": 0,
    "first7": 9,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 18,
+   "age": 19,
    "pv": null
   },
   {
@@ -972,7 +982,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 19,
+   "age": 20,
    "pv": null
   },
   {
@@ -988,7 +998,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 1,
-   "age": 23,
+   "age": 24,
    "pv": 51
   },
   {
@@ -1004,7 +1014,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 24,
+   "age": 25,
    "pv": 49
   },
   {
@@ -1020,7 +1030,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 27,
+   "age": 28,
    "pv": null
   },
   {
@@ -1031,12 +1041,12 @@
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 9,
-   "likes": 25,
+   "likes": 26,
    "comments": 0,
    "first7": 13,
-   "recent1": 0,
+   "recent1": 1,
    "recent7": 5,
-   "age": 30,
+   "age": 31,
    "pv": null
   },
   {
@@ -1052,7 +1062,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": null
   },
   {
@@ -1068,7 +1078,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 37,
+   "age": 38,
    "pv": 55
   },
   {
@@ -1084,7 +1094,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 40,
+   "age": 41,
    "pv": null
   },
   {
@@ -1100,7 +1110,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 41,
+   "age": 42,
    "pv": 54
   },
   {
@@ -1116,7 +1126,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": null
   },
   {
@@ -1132,7 +1142,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": null
   },
   {
@@ -1148,7 +1158,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 48,
    "pv": 58
   },
   {
@@ -1164,7 +1174,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 66
   },
   {
@@ -1180,7 +1190,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 52,
+   "age": 53,
    "pv": null
   },
   {
@@ -1196,7 +1206,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": null
   },
   {
@@ -1212,7 +1222,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": null
   },
   {
@@ -1228,7 +1238,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 59,
+   "age": 60,
    "pv": 59
   },
   {
@@ -1244,7 +1254,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 62,
+   "age": 63,
    "pv": 81
   },
   {
@@ -1260,7 +1270,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 110
   },
   {
@@ -1276,7 +1286,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 68,
    "pv": null
   },
   {
@@ -1292,7 +1302,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": null
   },
   {
@@ -1308,7 +1318,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 75,
+   "age": 76,
    "pv": null
   },
   {
@@ -1323,8 +1333,8 @@
    "comments": 2,
    "first7": 14,
    "recent1": 0,
-   "recent7": 1,
-   "age": 76,
+   "recent7": 0,
+   "age": 77,
    "pv": 124
   },
   {
@@ -1340,7 +1350,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 76,
+   "age": 77,
    "pv": null
   },
   {
@@ -1356,7 +1366,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": null
   },
   {
@@ -1372,7 +1382,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": 79
   },
   {
@@ -1388,7 +1398,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 81,
+   "age": 82,
    "pv": null
   },
   {
@@ -1404,7 +1414,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 81,
+   "age": 82,
    "pv": 59
   }
  ],
@@ -1423,9 +1433,9 @@
   },
   {
    "k": "水",
-   "n": 7,
+   "n": 8,
    "mean": 6.1,
-   "median": 5
+   "median": 5.0
   },
   {
    "k": "木",
@@ -1473,9 +1483,9 @@
   },
   {
    "k": "18-23時",
-   "n": 19,
-   "mean": 4.9,
-   "median": 4
+   "n": 20,
+   "mean": 5.0,
+   "median": 4.5
   }
  ],
  "by_cat": [
@@ -1487,9 +1497,9 @@
   },
   {
    "k": "創作全般",
-   "n": 9,
-   "mean": 4.1,
-   "median": 4
+   "n": 10,
+   "mean": 4.3,
+   "median": 5.0
   },
   {
    "k": "番号63",
@@ -1513,9 +1523,9 @@
  "by_tags": [
   {
    "k": "7個以下",
-   "n": 10,
-   "mean": 4.6,
-   "median": 4.5
+   "n": 11,
+   "mean": 4.7,
+   "median": 5
   },
   {
    "k": "8個以上",
