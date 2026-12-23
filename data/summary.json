@@ -1,6 +1,6 @@
 {
- "pv_total": 1675,
- "pv_calc": "2026/12/22 07:41",
+ "pv_total": 1696,
+ "pv_calc": "2026/12/23 15:46",
  "pv_daily": [
   {
    "date": "2026-11-30",
@@ -100,6 +100,11 @@
   {
    "date": "2026-12-22",
    "v": 15,
+   "days": 1
+  },
+  {
+   "date": "2026-12-23",
+   "v": 21,
    "days": 1
   }
  ],
@@ -855,7 +860,7 @@
    "recent1": 0,
    "recent7": 2,
    "age": 3,
-   "pv": null
+   "pv": 27
   },
   {
    "key": "n1c5375175373",
@@ -871,7 +876,7 @@
    "recent1": 0,
    "recent7": 3,
    "age": 3,
-   "pv": null
+   "pv": 22
   },
   {
    "key": "nfaca2eee0fe8",
@@ -887,7 +892,7 @@
    "recent1": 0,
    "recent7": 4,
    "age": 3,
-   "pv": null
+   "pv": 25
   },
   {
    "key": "n5b898fb799cb",
@@ -903,7 +908,7 @@
    "recent1": 0,
    "recent7": 2,
    "age": 4,
-   "pv": null
+   "pv": 22
   },
   {
    "key": "ndd8c5f0279ca",
@@ -919,7 +924,7 @@
    "recent1": 0,
    "recent7": 2,
    "age": 7,
-   "pv": null
+   "pv": 46
   },
   {
    "key": "n841c9c9c8421",
@@ -935,7 +940,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 10,
-   "pv": null
+   "pv": 33
   },
   {
    "key": "n171ee5111016",
@@ -951,7 +956,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 10,
-   "pv": null
+   "pv": 27
   },
   {
    "key": "n81822a5ef6aa",
@@ -967,7 +972,7 @@
    "recent1": 0,
    "recent7": 1,
    "age": 19,
-   "pv": null
+   "pv": 39
   },
   {
    "key": "n11a9878bd754",
@@ -983,7 +988,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 20,
-   "pv": null
+   "pv": 27
   },
   {
    "key": "n31eff77736dd",
@@ -1015,7 +1020,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 25,
-   "pv": 49
+   "pv": 50
   },
   {
    "key": "neb68b64df7e7",
@@ -1031,7 +1036,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 28,
-   "pv": null
+   "pv": 45
   },
   {
    "key": "n1a4bdaaeba89",
@@ -1047,7 +1052,7 @@
    "recent1": 1,
    "recent7": 5,
    "age": 31,
-   "pv": null
+   "pv": 48
   },
   {
    "key": "ne84c0939f11f",
@@ -1063,7 +1068,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 32,
-   "pv": null
+   "pv": 32
   },
   {
    "key": "n8fd63959b116",
@@ -1095,7 +1100,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 41,
-   "pv": null
+   "pv": 37
   },
   {
    "key": "n6d21be09b720",
@@ -1127,7 +1132,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 45,
-   "pv": null
+   "pv": 46
   },
   {
    "key": "nf8fa9ae7c5e2",
@@ -1143,7 +1148,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 47,
-   "pv": null
+   "pv": 41
   },
   {
    "key": "na009485f4842",
@@ -1175,7 +1180,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 50,
-   "pv": 66
+   "pv": 70
   },
   {
    "key": "n14c31ed7fd48",
@@ -1191,7 +1196,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 53,
-   "pv": null
+   "pv": 31
   },
   {
    "key": "n8f579297ad1e",
@@ -1207,7 +1212,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 54,
-   "pv": null
+   "pv": 36
   },
   {
    "key": "n42e86ac1a4a1",
@@ -1223,7 +1228,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 56,
-   "pv": null
+   "pv": 41
   },
   {
    "key": "n53b994a67da3",
@@ -1287,7 +1292,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 68,
-   "pv": null
+   "pv": 36
   },
   {
    "key": "nc896379c90eb",
@@ -1303,7 +1308,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 70,
-   "pv": null
+   "pv": 35
   },
   {
    "key": "nd45f0ea91c8c",
@@ -1319,7 +1324,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 76,
-   "pv": null
+   "pv": 27
   },
   {
    "key": "n610a8faa68ba",
@@ -1351,7 +1356,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 77,
-   "pv": null
+   "pv": 40
   },
   {
    "key": "n966ac20ec22b",
@@ -1367,7 +1372,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 79,
-   "pv": null
+   "pv": 42
   },
   {
    "key": "n4f01222d382b",
@@ -1383,7 +1388,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 80,
-   "pv": 79
+   "pv": 81
   },
   {
    "key": "n03b568430974",
@@ -1399,7 +1404,7 @@
    "recent1": 0,
    "recent7": 0,
    "age": 82,
-   "pv": null
+   "pv": 39
   },
   {
    "key": "n88cc21a93d89",
