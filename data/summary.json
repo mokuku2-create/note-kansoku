@@ -113,14 +113,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-24 05:05",
+ "updated": "2026-12-25 05:08",
  "followers_now": 76,
- "following_now": 158,
- "followers_diff": 1,
- "likes_total": 245,
- "likes_today": 0,
- "likes_7d": 18,
- "notes_count": 36,
+ "following_now": 161,
+ "followers_diff": 0,
+ "likes_total": 246,
+ "likes_today": 1,
+ "likes_7d": 17,
+ "notes_count": 37,
  "followers": [
   {
    "date": "2026-10-07",
@@ -434,6 +434,11 @@
   },
   {
    "date": "2026-12-24",
+   "v": 76,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-25",
    "v": 76,
    "src": "daily"
   }
@@ -858,9 +863,30 @@
    "date": "2026-12-24",
    "v": 0,
    "cum": 245
+  },
+  {
+   "date": "2026-12-25",
+   "v": 1,
+   "cum": 246
   }
  ],
  "articles": [
+  {
+   "key": "nf2467ed0998b",
+   "title": "コードだけで、どこまで描けるか 第四集 ―― Claude Opus 5.6 に「最高性能」をお願いした12本",
+   "published": "2026-12-25 04:03",
+   "wd": "金",
+   "hour": 4,
+   "cat": "創作全般",
+   "tags": 12,
+   "likes": 1,
+   "comments": 0,
+   "first7": 1,
+   "recent1": 1,
+   "recent7": 1,
+   "age": 0,
+   "pv": null
+  },
   {
    "key": "na2b0e8f82a78",
    "title": "100人中91人が「かんぱつ」と言う。だから「正解」と言わない2択を作りました ―― 『世間どっち』",
@@ -872,9 +898,9 @@
    "likes": 3,
    "comments": 0,
    "first7": 3,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 3,
-   "age": 4,
+   "age": 5,
    "pv": 30
   },
   {
@@ -890,7 +916,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 4,
+   "age": 5,
    "pv": 24
   },
   {
@@ -906,7 +932,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 4,
+   "age": 5,
    "pv": 25
   },
   {
@@ -922,7 +948,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 2,
-   "age": 5,
+   "age": 6,
    "pv": 23
   },
   {
@@ -937,8 +963,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 1,
-   "age": 8,
+   "recent7": 0,
+   "age": 9,
    "pv": 46
   },
   {
@@ -954,7 +980,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 11,
+   "age": 12,
    "pv": 33
   },
   {
@@ -970,7 +996,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 11,
+   "age": 12,
    "pv": 27
   },
   {
@@ -986,7 +1012,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 20,
+   "age": 21,
    "pv": 40
   },
   {
@@ -1002,7 +1028,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 21,
+   "age": 22,
    "pv": 27
   },
   {
@@ -1018,7 +1044,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": 51
   },
   {
@@ -1034,7 +1060,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 27,
    "pv": 51
   },
   {
@@ -1050,7 +1076,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 29,
+   "age": 30,
    "pv": 45
   },
   {
@@ -1065,8 +1091,8 @@
    "comments": 0,
    "first7": 13,
    "recent1": 0,
-   "recent7": 4,
-   "age": 32,
+   "recent7": 3,
+   "age": 33,
    "pv": 48
   },
   {
@@ -1082,7 +1108,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 33,
+   "age": 34,
    "pv": 33
   },
   {
@@ -1098,7 +1124,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 40,
    "pv": 55
   },
   {
@@ -1114,7 +1140,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 42,
+   "age": 43,
    "pv": 38
   },
   {
@@ -1130,7 +1156,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 43,
+   "age": 44,
    "pv": 54
   },
   {
@@ -1146,7 +1172,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 46,
+   "age": 47,
    "pv": 46
   },
   {
@@ -1162,7 +1188,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 48,
+   "age": 49,
    "pv": 41
   },
   {
@@ -1178,7 +1204,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 58
   },
   {
@@ -1194,7 +1220,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": 70
   },
   {
@@ -1210,7 +1236,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 55,
    "pv": 31
   },
   {
@@ -1226,7 +1252,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 36
   },
   {
@@ -1242,7 +1268,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 41
   },
   {
@@ -1258,7 +1284,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 62,
    "pv": 59
   },
   {
@@ -1274,7 +1300,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 64,
+   "age": 65,
    "pv": 82
   },
   {
@@ -1290,7 +1316,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 65,
+   "age": 66,
    "pv": 110
   },
   {
@@ -1306,7 +1332,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": 36
   },
   {
@@ -1322,7 +1348,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 71,
+   "age": 72,
    "pv": 36
   },
   {
@@ -1338,7 +1364,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 77,
+   "age": 78,
    "pv": 27
   },
   {
@@ -1354,7 +1380,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": 124
   },
   {
@@ -1370,7 +1396,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": 40
   },
   {
@@ -1386,7 +1412,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 80,
+   "age": 81,
    "pv": 42
   },
   {
@@ -1402,7 +1428,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 81,
+   "age": 82,
    "pv": 81
   },
   {
@@ -1418,7 +1444,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 84,
    "pv": 39
   },
   {
@@ -1434,7 +1460,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 84,
    "pv": 59
   }
  ],
@@ -1602,6 +1628,10 @@
   {
    "week": "2026-12-14",
    "n": 5
+  },
+  {
+   "week": "2026-12-21",
+   "n": 1
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
