@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-25 05:09",
+ "updated": "2026-12-26 05:00",
  "games": [
   {
    "id": "seken-dotchi",
    "title": "世間どっち",
    "published": "2026-12-20",
-   "views": 89,
-   "diff": 3,
+   "views": 91,
+   "diff": 2,
    "week": null,
    "first7": null,
    "ratings": 0,
@@ -20,7 +20,7 @@
      "top": 100.0
     }
    ],
-   "uu_yday": 3,
+   "uu_yday": 0,
    "uu_7d": 79,
    "boards_total": [
     45
@@ -30,9 +30,9 @@
    "id": "kakei-dotchi",
    "title": "家計どっち",
    "published": "2026-12-03",
-   "views": 98,
+   "views": 99,
    "diff": 1,
-   "week": 9,
+   "week": 10,
    "first7": 79,
    "ratings": 0,
    "comments": 2,
@@ -40,12 +40,12 @@
     {
      "no": 1,
      "title": "稼いだ額",
-     "n": 6,
+     "n": 5,
      "users": 2,
      "top": 168407.0
     }
    ],
-   "uu_yday": 1,
+   "uu_yday": 0,
    "uu_7d": 9,
    "boards_total": [
     6
@@ -55,9 +55,9 @@
    "id": "chumon-kikimasen",
    "title": "注文は聞きません ―第一話 最後の乗務―(体験版)",
    "published": "2026-11-29",
-   "views": 256,
-   "diff": 3,
-   "week": 24,
+   "views": 261,
+   "diff": 5,
+   "week": 29,
    "first7": 164,
    "ratings": 0,
    "comments": 0,
@@ -70,8 +70,8 @@
      "top": 1.0
     }
    ],
-   "uu_yday": 4,
-   "uu_7d": 24,
+   "uu_yday": 0,
+   "uu_7d": 23,
    "boards_total": [
     5
    ]
@@ -81,7 +81,7 @@
    "title": "こころの距離 ―大正写真館―",
    "published": "2026-11-15",
    "views": 371,
-   "diff": 1,
+   "diff": 0,
    "week": 14,
    "first7": 233,
    "ratings": 2,
@@ -95,8 +95,8 @@
      "top": 55.0
     }
    ],
-   "uu_yday": 1,
-   "uu_7d": 12,
+   "uu_yday": 0,
+   "uu_7d": 9,
    "boards_total": [
     3
    ]
@@ -105,9 +105,9 @@
    "id": "koto-musubi-3",
    "title": "琴結び -KOTO MUSUBI- 巻三",
    "published": "2026-10-25",
-   "views": 233,
-   "diff": 1,
-   "week": 6,
+   "views": 235,
+   "diff": 2,
+   "week": 8,
    "first7": 101,
    "ratings": 0,
    "comments": 1,
@@ -120,7 +120,7 @@
      "top": 324.0
     }
    ],
-   "uu_yday": 1,
+   "uu_yday": 0,
    "uu_7d": 6,
    "boards_total": [
     2
@@ -130,9 +130,9 @@
    "id": "ippitsu",
    "title": "一筆 ―墨還し―",
    "published": "2026-10-20",
-   "views": 301,
-   "diff": 0,
-   "week": 10,
+   "views": 304,
+   "diff": 3,
+   "week": 11,
    "first7": 163,
    "ratings": 0,
    "comments": 0,
@@ -147,13 +147,13 @@
     {
      "no": 2,
      "title": "一筆で斬った最多数",
-     "n": 4,
+     "n": 5,
      "users": 3,
      "top": 11.0
     }
    ],
-   "uu_yday": 2,
-   "uu_7d": 11,
+   "uu_yday": 0,
+   "uu_7d": 8,
    "boards_total": [
     1,
     4
@@ -163,9 +163,9 @@
    "id": "koto-musubi-2",
    "title": "琴結び -KOTO MUSUBI- 巻二",
    "published": "2026-09-27",
-   "views": 942,
-   "diff": 2,
-   "week": 14,
+   "views": 943,
+   "diff": 1,
+   "week": 15,
    "first7": 482,
    "ratings": 1,
    "comments": 2,
@@ -179,7 +179,7 @@
     }
    ],
    "uu_yday": 1,
-   "uu_7d": 10,
+   "uu_7d": 11,
    "boards_total": [
     4
    ]
@@ -188,9 +188,9 @@
    "id": "koto-musubi",
    "title": "琴結び -KOTO MUSUBI-",
    "published": "2026-09-22",
-   "views": 1904,
+   "views": 1905,
    "diff": 1,
-   "week": 20,
+   "week": 18,
    "first7": 995,
    "ratings": 6,
    "comments": 10,
@@ -203,8 +203,8 @@
      "top": 98.0
     }
    ],
-   "uu_yday": 1,
-   "uu_7d": 20,
+   "uu_yday": 0,
+   "uu_7d": 17,
    "boards_total": [
     11
    ]
@@ -213,7 +213,7 @@
    "id": "tairyo-sukui",
    "title": "大漁すくい",
    "published": "2026-09-20",
-   "views": 737,
+   "views": 738,
    "diff": 1,
    "week": 8,
    "first7": 179,
@@ -223,14 +223,14 @@
     {
      "no": 1,
      "title": "夜店の点",
-     "n": 10,
+     "n": 11,
      "users": 9,
      "top": 13195.0
     },
     {
      "no": 2,
      "title": "一網の匹数",
-     "n": 10,
+     "n": 11,
      "users": 9,
      "top": 28.0
     }
@@ -247,8 +247,8 @@
    "title": "間違いなし！",
    "published": "2026-09-13",
    "views": 951,
-   "diff": 2,
-   "week": 16,
+   "diff": 0,
+   "week": 14,
    "first7": 358,
    "ratings": 3,
    "comments": 2,
@@ -256,7 +256,7 @@
     {
      "no": 1,
      "title": "客室・初級の最長連続",
-     "n": 30,
+     "n": 29,
      "users": 28,
      "top": 71.0
     },
@@ -268,8 +268,8 @@
      "top": 32.0
     }
    ],
-   "uu_yday": 2,
-   "uu_7d": 16,
+   "uu_yday": 0,
+   "uu_7d": 14,
    "boards_total": [
     30,
     2
@@ -312,8 +312,8 @@
    "id": "midnight-round",
    "title": "真夜中の配達",
    "published": "2026-08-30",
-   "views": 741,
-   "diff": 3,
+   "views": 742,
+   "diff": 1,
    "week": 13,
    "first7": 144,
    "ratings": 0,
@@ -334,7 +334,7 @@
      "top": 2296.0
     }
    ],
-   "uu_yday": 3,
+   "uu_yday": 0,
    "uu_7d": 13,
    "boards_total": [
     11,
@@ -345,9 +345,9 @@
    "id": "midnight-local",
    "title": "真夜中の終電",
    "published": "2026-08-27",
-   "views": 1902,
-   "diff": 6,
-   "week": 50,
+   "views": 1906,
+   "diff": 4,
+   "week": 49,
    "first7": 302,
    "ratings": 2,
    "comments": 2,
@@ -368,7 +368,7 @@
     }
    ],
    "uu_yday": 3,
-   "uu_7d": 45,
+   "uu_7d": 44,
    "boards_total": [
     31,
     27
@@ -379,7 +379,7 @@
    "title": "真夜中の逃走",
    "published": "2026-08-24",
    "views": 770,
-   "diff": 3,
+   "diff": 0,
    "week": 7,
    "first7": 284,
    "ratings": 1,
@@ -400,7 +400,7 @@
      "top": 3.0
     }
    ],
-   "uu_yday": 3,
+   "uu_yday": 0,
    "uu_7d": 7,
    "boards_total": [
     20,
@@ -411,15 +411,15 @@
    "id": "kirameki-janhime",
    "title": "きらめき雀姫",
    "published": "2026-08-23",
-   "views": 671,
-   "diff": 5,
-   "week": 56,
+   "views": 681,
+   "diff": 10,
+   "week": 59,
    "first7": 160,
    "ratings": 1,
    "comments": 0,
    "boards": [],
-   "uu_yday": 5,
-   "uu_7d": 37,
+   "uu_yday": 1,
+   "uu_7d": 30,
    "boards_total": []
   }
  ],
@@ -553,6 +553,11 @@
    {
     "date": "2026-12-25",
     "v": 256,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 261,
     "src": "daily"
    }
   ],
@@ -781,6 +786,11 @@
     "date": "2026-12-25",
     "v": 301,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 304,
+    "src": "daily"
    }
   ],
   "kakei-dotchi": [
@@ -892,6 +902,11 @@
    {
     "date": "2026-12-25",
     "v": 98,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 99,
     "src": "daily"
    }
   ],
@@ -1320,6 +1335,11 @@
     "date": "2026-12-25",
     "v": 671,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 681,
+    "src": "daily"
    }
   ],
   "kokoro-no-kyori": [
@@ -1475,6 +1495,11 @@
    },
    {
     "date": "2026-12-25",
+    "v": 371,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
     "v": 371,
     "src": "daily"
    }
@@ -1829,6 +1854,11 @@
     "date": "2026-12-25",
     "v": 1904,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 1905,
+    "src": "daily"
    }
   ],
   "koto-musubi-2": [
@@ -2156,6 +2186,11 @@
     "date": "2026-12-25",
     "v": 942,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 943,
+    "src": "daily"
    }
   ],
   "koto-musubi-3": [
@@ -2357,6 +2392,11 @@
    {
     "date": "2026-12-25",
     "v": 233,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 235,
     "src": "daily"
    }
   ],
@@ -2748,6 +2788,11 @@
    },
    {
     "date": "2026-12-25",
+    "v": 951,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
     "v": 951,
     "src": "daily"
    }
@@ -3172,6 +3217,11 @@
     "date": "2026-12-25",
     "v": 770,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 770,
+    "src": "daily"
    }
   ],
   "midnight-local": [
@@ -3594,6 +3644,11 @@
     "date": "2026-12-25",
     "v": 1902,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 1906,
+    "src": "daily"
    }
   ],
   "midnight-round": [
@@ -4006,6 +4061,11 @@
     "date": "2026-12-25",
     "v": 741,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 742,
+    "src": "daily"
    }
   ],
   "seken-dotchi": [
@@ -4032,6 +4092,11 @@
    {
     "date": "2026-12-25",
     "v": 89,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 91,
     "src": "daily"
    }
   ],
@@ -4394,6 +4459,11 @@
    {
     "date": "2026-12-25",
     "v": 737,
+    "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 738,
     "src": "daily"
    }
   ],
@@ -4792,6 +4862,11 @@
     "date": "2026-12-25",
     "v": 633,
     "src": "daily"
+   },
+   {
+    "date": "2026-12-26",
+    "v": 633,
+    "src": "daily"
    }
   ]
  },
@@ -4926,6 +5001,11 @@
     "date": "2026-12-24",
     "pv": 4,
     "uu": 4
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "ippitsu": [
@@ -5143,6 +5223,11 @@
     "date": "2026-12-24",
     "pv": 2,
     "uu": 2
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "kakei-dotchi": [
@@ -5255,6 +5340,11 @@
     "date": "2026-12-24",
     "pv": 1,
     "uu": 1
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "kirameki-janhime": [
@@ -5674,6 +5764,11 @@
     "date": "2026-12-24",
     "pv": 1,
     "uu": 1
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "koto-musubi": [
@@ -5876,6 +5971,11 @@
     "date": "2026-12-24",
     "pv": 1,
     "uu": 1
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "koto-musubi-2": [
@@ -6315,6 +6415,11 @@
     "date": "2026-12-24",
     "pv": 1,
     "uu": 1
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "machigai-nashi": [
@@ -6547,6 +6652,11 @@
     "date": "2026-12-24",
     "pv": 2,
     "uu": 2
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "midnight-escape": [
@@ -6764,6 +6874,11 @@
     "date": "2026-12-24",
     "pv": 3,
     "uu": 3
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "midnight-local": [
@@ -7213,6 +7328,11 @@
     "date": "2026-12-24",
     "pv": 3,
     "uu": 3
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "seken-dotchi": [
@@ -7240,6 +7360,11 @@
     "date": "2026-12-24",
     "pv": 3,
     "uu": 3
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ],
   "tairyo-sukui": [
@@ -7699,10 +7824,15 @@
     "date": "2026-12-24",
     "pv": 0,
     "uu": 0
+   },
+   {
+    "date": "2026-12-25",
+    "pv": 0,
+    "uu": 0
    }
   ]
  },
  "login_taken": "2026-12-25",
- "views_total": 10599,
+ "views_total": 10630,
  "note": "閲覧はページを開いた回数(人数ではない)。白抜きの点は手でつけた台帳(unityroom-metrics)の値。板は公開のランキングに見える件数で、期限の切れたゲストの記録は消える"
 }

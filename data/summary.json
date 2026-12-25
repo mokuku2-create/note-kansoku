@@ -118,14 +118,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-25 05:08",
+ "updated": "2026-12-26 04:59",
  "followers_now": 76,
  "following_now": 161,
  "followers_diff": 0,
- "likes_total": 246,
+ "likes_total": 254,
  "likes_today": 1,
- "likes_7d": 17,
- "notes_count": 37,
+ "likes_7d": 23,
+ "notes_count": 38,
  "followers": [
   {
    "date": "2026-10-07",
@@ -444,6 +444,11 @@
   },
   {
    "date": "2026-12-25",
+   "v": 76,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-26",
    "v": 76,
    "src": "daily"
   }
@@ -871,11 +876,32 @@
   },
   {
    "date": "2026-12-25",
+   "v": 8,
+   "cum": 253
+  },
+  {
+   "date": "2026-12-26",
    "v": 1,
-   "cum": 246
+   "cum": 254
   }
  ],
  "articles": [
+  {
+   "key": "nf58547c3e753",
+   "title": "コードだけで、人は描けるか ―― Claude Opus 5.6・Fable 5.2・Opus 5.5 に同じお題を渡してみた",
+   "published": "2026-12-25 19:42",
+   "wd": "金",
+   "hour": 19,
+   "cat": "DIY・ものづくり",
+   "tags": 12,
+   "likes": 4,
+   "comments": 0,
+   "first7": 4,
+   "recent1": 4,
+   "recent7": 4,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "nf2467ed0998b",
    "title": "コードだけで、どこまで描けるか 第四集 ―― Claude Opus 5.6 に「最高性能」をお願いした12本",
@@ -884,12 +910,12 @@
    "hour": 4,
    "cat": "創作全般",
    "tags": 12,
-   "likes": 1,
+   "likes": 5,
    "comments": 0,
-   "first7": 1,
-   "recent1": 1,
-   "recent7": 1,
-   "age": 0,
+   "first7": 5,
+   "recent1": 5,
+   "recent7": 5,
+   "age": 1,
    "pv": 0
   },
   {
@@ -905,7 +931,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 5,
+   "age": 6,
    "pv": 32
   },
   {
@@ -921,7 +947,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 5,
+   "age": 6,
    "pv": 24
   },
   {
@@ -937,7 +963,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 5,
+   "age": 6,
    "pv": 25
   },
   {
@@ -952,8 +978,8 @@
    "comments": 0,
    "first7": 2,
    "recent1": 0,
-   "recent7": 2,
-   "age": 6,
+   "recent7": 0,
+   "age": 7,
    "pv": 23
   },
   {
@@ -969,7 +995,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 9,
+   "age": 10,
    "pv": 46
   },
   {
@@ -985,7 +1011,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 12,
+   "age": 13,
    "pv": 33
   },
   {
@@ -1001,7 +1027,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 12,
+   "age": 13,
    "pv": 27
   },
   {
@@ -1017,7 +1043,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 21,
+   "age": 22,
    "pv": 40
   },
   {
@@ -1033,7 +1059,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 22,
+   "age": 23,
    "pv": 27
   },
   {
@@ -1049,7 +1075,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 27,
    "pv": 51
   },
   {
@@ -1065,7 +1091,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 27,
+   "age": 28,
    "pv": 51
   },
   {
@@ -1081,7 +1107,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 30,
+   "age": 31,
    "pv": 45
   },
   {
@@ -1097,7 +1123,7 @@
    "first7": 13,
    "recent1": 0,
    "recent7": 3,
-   "age": 33,
+   "age": 34,
    "pv": 48
   },
   {
@@ -1113,7 +1139,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 33
   },
   {
@@ -1129,7 +1155,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 40,
+   "age": 41,
    "pv": 55
   },
   {
@@ -1145,7 +1171,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 43,
+   "age": 44,
    "pv": 38
   },
   {
@@ -1161,7 +1187,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 54
   },
   {
@@ -1177,7 +1203,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 48,
    "pv": 46
   },
   {
@@ -1193,7 +1219,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 50,
    "pv": 41
   },
   {
@@ -1209,7 +1235,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": 60
   },
   {
@@ -1225,7 +1251,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 52,
+   "age": 53,
    "pv": 70
   },
   {
@@ -1241,7 +1267,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 56,
    "pv": 31
   },
   {
@@ -1257,7 +1283,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": 36
   },
   {
@@ -1273,7 +1299,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 58,
+   "age": 59,
    "pv": 41
   },
   {
@@ -1289,7 +1315,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 62,
+   "age": 63,
    "pv": 59
   },
   {
@@ -1305,7 +1331,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 65,
+   "age": 66,
    "pv": 82
   },
   {
@@ -1321,7 +1347,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 110
   },
   {
@@ -1337,7 +1363,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 70,
+   "age": 71,
    "pv": 36
   },
   {
@@ -1353,7 +1379,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 72,
+   "age": 73,
    "pv": 36
   },
   {
@@ -1369,7 +1395,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 78,
+   "age": 79,
    "pv": 27
   },
   {
@@ -1385,7 +1411,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": 124
   },
   {
@@ -1401,7 +1427,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": 40
   },
   {
@@ -1417,7 +1443,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 81,
+   "age": 82,
    "pv": 42
   },
   {
@@ -1433,7 +1459,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 82,
+   "age": 83,
    "pv": 87
   },
   {
@@ -1449,7 +1475,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 84,
+   "age": 85,
    "pv": 39
   },
   {
@@ -1465,7 +1491,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 84,
+   "age": 85,
    "pv": 59
   }
  ],
@@ -1502,9 +1528,9 @@
   },
   {
    "k": "土",
-   "n": 4,
-   "mean": 6.0,
-   "median": 5.0
+   "n": 5,
+   "mean": 5.2,
+   "median": 4
   },
   {
    "k": "日",
@@ -1522,9 +1548,9 @@
   },
   {
    "k": "6-11時",
-   "n": 6,
-   "mean": 6.8,
-   "median": 6.5
+   "n": 7,
+   "mean": 6.1,
+   "median": 6
   },
   {
    "k": "12-17時",
@@ -1566,9 +1592,9 @@
   },
   {
    "k": "詩(推定)",
-   "n": 4,
-   "mean": 3.0,
-   "median": 2.5
+   "n": 5,
+   "mean": 2.8,
+   "median": 2
   }
  ],
  "by_tags": [
@@ -1580,9 +1606,9 @@
   },
   {
    "k": "8個以上",
-   "n": 21,
-   "mean": 5.3,
-   "median": 5
+   "n": 22,
+   "mean": 5.2,
+   "median": 4.5
   }
  ],
  "weekly_posts": [
@@ -1636,7 +1662,7 @@
   },
   {
    "week": "2026-12-21",
-   "n": 1
+   "n": 2
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
