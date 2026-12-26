@@ -123,14 +123,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-26 04:59",
- "followers_now": 76,
- "following_now": 161,
- "followers_diff": 0,
- "likes_total": 254,
- "likes_today": 1,
- "likes_7d": 23,
- "notes_count": 38,
+ "updated": "2026-12-27 04:00",
+ "followers_now": 78,
+ "following_now": 164,
+ "followers_diff": 2,
+ "likes_total": 262,
+ "likes_today": 0,
+ "likes_7d": 22,
+ "notes_count": 40,
  "followers": [
   {
    "date": "2026-10-07",
@@ -455,6 +455,11 @@
   {
    "date": "2026-12-26",
    "v": 76,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-27",
+   "v": 78,
    "src": "daily"
   }
  ],
@@ -886,11 +891,48 @@
   },
   {
    "date": "2026-12-26",
-   "v": 1,
-   "cum": 254
+   "v": 9,
+   "cum": 262
+  },
+  {
+   "date": "2026-12-27",
+   "v": 0,
+   "cum": 262
   }
  ],
  "articles": [
+  {
+   "key": "n6dacda7e579a",
+   "title": "大家さんが来る。詰め方は432通り、バレないのは6通り ―― 押し入れのパズル『その隠し方、バレてます。』",
+   "published": "2026-12-26 18:15",
+   "wd": "土",
+   "hour": 18,
+   "cat": "創作全般",
+   "tags": 10,
+   "likes": 2,
+   "comments": 0,
+   "first7": 2,
+   "recent1": 2,
+   "recent7": 2,
+   "age": 1,
+   "pv": null
+  },
+  {
+   "key": "n9e5fcb5c8c2b",
+   "title": "検索履歴は、一か月前で途切れていた｜シンギュラリティの痕跡 第1話 前編「検索欄」",
+   "published": "2026-12-26 08:50",
+   "wd": "土",
+   "hour": 8,
+   "cat": "番号135",
+   "tags": 5,
+   "likes": 4,
+   "comments": 0,
+   "first7": 4,
+   "recent1": 4,
+   "recent7": 4,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "nf58547c3e753",
    "title": "コードだけで、人は描けるか ―― Claude Opus 5.6・Fable 5.2・Opus 5.5 に同じお題を渡してみた",
@@ -899,12 +941,12 @@
    "hour": 19,
    "cat": "DIY・ものづくり",
    "tags": 12,
-   "likes": 4,
+   "likes": 5,
    "comments": 0,
-   "first7": 4,
-   "recent1": 4,
-   "recent7": 4,
-   "age": 1,
+   "first7": 5,
+   "recent1": 2,
+   "recent7": 5,
+   "age": 2,
    "pv": 22
   },
   {
@@ -915,12 +957,12 @@
    "hour": 4,
    "cat": "創作全般",
    "tags": 12,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
-   "first7": 5,
-   "recent1": 5,
-   "recent7": 5,
-   "age": 1,
+   "first7": 6,
+   "recent1": 1,
+   "recent7": 6,
+   "age": 2,
    "pv": 10
   },
   {
@@ -936,7 +978,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 6,
+   "age": 7,
    "pv": 34
   },
   {
@@ -951,8 +993,8 @@
    "comments": 0,
    "first7": 3,
    "recent1": 0,
-   "recent7": 3,
-   "age": 6,
+   "recent7": 0,
+   "age": 7,
    "pv": 24
   },
   {
@@ -967,8 +1009,8 @@
    "comments": 0,
    "first7": 4,
    "recent1": 0,
-   "recent7": 4,
-   "age": 6,
+   "recent7": 0,
+   "age": 7,
    "pv": 25
   },
   {
@@ -984,7 +1026,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 7,
+   "age": 8,
    "pv": 26
   },
   {
@@ -1000,7 +1042,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 10,
+   "age": 11,
    "pv": 46
   },
   {
@@ -1016,7 +1058,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 13,
+   "age": 14,
    "pv": 34
   },
   {
@@ -1032,7 +1074,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 13,
+   "age": 14,
    "pv": 27
   },
   {
@@ -1048,7 +1090,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 1,
-   "age": 22,
+   "age": 23,
    "pv": 41
   },
   {
@@ -1064,7 +1106,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 23,
+   "age": 24,
    "pv": 27
   },
   {
@@ -1080,7 +1122,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 27,
+   "age": 28,
    "pv": 51
   },
   {
@@ -1096,7 +1138,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 28,
+   "age": 29,
    "pv": 52
   },
   {
@@ -1112,7 +1154,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 45
   },
   {
@@ -1127,8 +1169,8 @@
    "comments": 0,
    "first7": 13,
    "recent1": 0,
-   "recent7": 3,
-   "age": 34,
+   "recent7": 1,
+   "age": 35,
    "pv": 51
   },
   {
@@ -1144,7 +1186,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 36,
    "pv": 33
   },
   {
@@ -1160,7 +1202,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 41,
+   "age": 42,
    "pv": 55
   },
   {
@@ -1176,7 +1218,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 40
   },
   {
@@ -1192,7 +1234,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 45,
+   "age": 46,
    "pv": 54
   },
   {
@@ -1208,7 +1250,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 48,
+   "age": 49,
    "pv": 46
   },
   {
@@ -1224,7 +1266,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 50,
+   "age": 51,
    "pv": 41
   },
   {
@@ -1240,7 +1282,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": 60
   },
   {
@@ -1256,7 +1298,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": 70
   },
   {
@@ -1272,7 +1314,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": 31
   },
   {
@@ -1288,7 +1330,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 58,
    "pv": 36
   },
   {
@@ -1304,7 +1346,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 59,
+   "age": 60,
    "pv": 41
   },
   {
@@ -1320,7 +1362,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 63,
+   "age": 64,
    "pv": 59
   },
   {
@@ -1336,7 +1378,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 82
   },
   {
@@ -1352,7 +1394,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 68,
    "pv": 110
   },
   {
@@ -1368,7 +1410,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 71,
+   "age": 72,
    "pv": 36
   },
   {
@@ -1384,7 +1426,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 73,
+   "age": 74,
    "pv": 36
   },
   {
@@ -1400,7 +1442,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 79,
+   "age": 80,
    "pv": 27
   },
   {
@@ -1416,7 +1458,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 80,
+   "age": 81,
    "pv": 124
   },
   {
@@ -1432,7 +1474,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 80,
+   "age": 81,
    "pv": 40
   },
   {
@@ -1448,7 +1490,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 82,
+   "age": 83,
    "pv": 42
   },
   {
@@ -1464,7 +1506,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 84,
    "pv": 89
   },
   {
@@ -1480,7 +1522,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 85,
+   "age": 86,
    "pv": 39
   },
   {
@@ -1496,7 +1538,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 85,
+   "age": 86,
    "pv": 59
   }
  ],
@@ -1539,23 +1581,23 @@
   },
   {
    "k": "日",
-   "n": 7,
-   "mean": 6.1,
-   "median": 6
+   "n": 10,
+   "mean": 5.3,
+   "median": 5.0
   }
  ],
  "by_hour": [
   {
    "k": "0-5時",
-   "n": 3,
-   "mean": 3.0,
-   "median": 3
+   "n": 4,
+   "mean": 3.2,
+   "median": 3.5
   },
   {
    "k": "6-11時",
-   "n": 7,
-   "mean": 6.1,
-   "median": 6
+   "n": 8,
+   "mean": 5.8,
+   "median": 6.0
   },
   {
    "k": "12-17時",
@@ -1565,9 +1607,9 @@
   },
   {
    "k": "18-23時",
-   "n": 20,
-   "mean": 5.0,
-   "median": 4.5
+   "n": 21,
+   "mean": 4.9,
+   "median": 4
   }
  ],
  "by_cat": [
@@ -1578,10 +1620,16 @@
    "median": 5.0
   },
   {
+   "k": "エンタメ",
+   "n": 1,
+   "mean": 4.0,
+   "median": 4
+  },
+  {
    "k": "創作全般",
-   "n": 10,
-   "mean": 4.3,
-   "median": 5.0
+   "n": 12,
+   "mean": 4.1,
+   "median": 4.0
   },
   {
    "k": "番号63",
@@ -1605,15 +1653,15 @@
  "by_tags": [
   {
    "k": "7個以下",
-   "n": 11,
-   "mean": 4.7,
-   "median": 5
+   "n": 13,
+   "mean": 4.5,
+   "median": 4
   },
   {
    "k": "8個以上",
-   "n": 22,
-   "mean": 5.2,
-   "median": 4.5
+   "n": 23,
+   "mean": 5.1,
+   "median": 4
   }
  ],
  "weekly_posts": [
@@ -1667,7 +1715,7 @@
   },
   {
    "week": "2026-12-21",
-   "n": 2
+   "n": 4
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
