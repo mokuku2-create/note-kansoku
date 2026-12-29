@@ -138,14 +138,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-29 08:53",
+ "updated": "2026-12-30 06:26",
  "followers_now": 81,
  "following_now": 171,
- "followers_diff": 2,
- "likes_total": 267,
+ "followers_diff": 0,
+ "likes_total": 268,
  "likes_today": 0,
  "likes_7d": 23,
- "notes_count": 41,
+ "notes_count": 42,
  "followers": [
   {
    "date": "2026-10-07",
@@ -484,6 +484,11 @@
   },
   {
    "date": "2026-12-29",
+   "v": 81,
+   "src": "daily"
+  },
+  {
+   "date": "2026-12-30",
    "v": 81,
    "src": "daily"
   }
@@ -931,11 +936,32 @@
   },
   {
    "date": "2026-12-29",
+   "v": 1,
+   "cum": 268
+  },
+  {
+   "date": "2026-12-30",
    "v": 0,
-   "cum": 267
+   "cum": 268
   }
  ],
  "articles": [
+  {
+   "key": "n34cedb9fc93e",
+   "title": "ゲームの押し入れを、3Dプリンターで本物にした ―― Claude の「3D Builds」で、設計から組み立てまで2日",
+   "published": "2026-12-29 23:28",
+   "wd": "火",
+   "hour": 23,
+   "cat": "DIY・ものづくり",
+   "tags": 11,
+   "likes": 0,
+   "comments": 0,
+   "first7": 0,
+   "recent1": 0,
+   "recent7": 0,
+   "age": 1,
+   "pv": null
+  },
   {
    "key": "n8d8324ee9253",
    "title": "きれいすぎて、疑われました｜みやした弁当 日替わりニュース 第4話",
@@ -944,12 +970,12 @@
    "hour": 8,
    "cat": "DIY・ものづくり",
    "tags": 7,
-   "likes": 3,
-   "comments": 2,
-   "first7": 3,
-   "recent1": 0,
-   "recent7": 3,
-   "age": 2,
+   "likes": 4,
+   "comments": 3,
+   "first7": 4,
+   "recent1": 1,
+   "recent7": 4,
+   "age": 3,
    "pv": 38
   },
   {
@@ -965,7 +991,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 3,
+   "age": 4,
    "pv": 23
   },
   {
@@ -981,7 +1007,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 3,
+   "age": 4,
    "pv": 31
   },
   {
@@ -997,7 +1023,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 5,
-   "age": 4,
+   "age": 5,
    "pv": 38
   },
   {
@@ -1013,7 +1039,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 6,
-   "age": 4,
+   "age": 5,
    "pv": 18
   },
   {
@@ -1028,8 +1054,8 @@
    "comments": 0,
    "first7": 3,
    "recent1": 0,
-   "recent7": 1,
-   "age": 9,
+   "recent7": 0,
+   "age": 10,
    "pv": 34
   },
   {
@@ -1045,7 +1071,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 9,
+   "age": 10,
    "pv": 24
   },
   {
@@ -1061,7 +1087,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 9,
+   "age": 10,
    "pv": 26
   },
   {
@@ -1077,7 +1103,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 10,
+   "age": 11,
    "pv": 26
   },
   {
@@ -1093,7 +1119,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 13,
+   "age": 14,
    "pv": 47
   },
   {
@@ -1109,7 +1135,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 16,
+   "age": 17,
    "pv": 35
   },
   {
@@ -1125,7 +1151,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 16,
+   "age": 17,
    "pv": 27
   },
   {
@@ -1141,7 +1167,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 25,
+   "age": 26,
    "pv": 41
   },
   {
@@ -1157,7 +1183,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 27,
    "pv": 27
   },
   {
@@ -1173,7 +1199,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 30,
+   "age": 31,
    "pv": 51
   },
   {
@@ -1189,7 +1215,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 32,
    "pv": 52
   },
   {
@@ -1205,7 +1231,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 34,
+   "age": 35,
    "pv": 48
   },
   {
@@ -1219,9 +1245,9 @@
    "likes": 27,
    "comments": 0,
    "first7": 13,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 1,
-   "age": 37,
+   "age": 38,
    "pv": 54
   },
   {
@@ -1237,7 +1263,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 38,
+   "age": 39,
    "pv": 35
   },
   {
@@ -1253,7 +1279,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 44,
+   "age": 45,
    "pv": 55
   },
   {
@@ -1269,7 +1295,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 47,
+   "age": 48,
    "pv": 42
   },
   {
@@ -1285,7 +1311,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 48,
+   "age": 49,
    "pv": 54
   },
   {
@@ -1301,7 +1327,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 51,
+   "age": 52,
    "pv": 46
   },
   {
@@ -1317,7 +1343,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 53,
+   "age": 54,
    "pv": 41
   },
   {
@@ -1333,7 +1359,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 55,
    "pv": 61
   },
   {
@@ -1349,7 +1375,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 56,
+   "age": 57,
    "pv": 71
   },
   {
@@ -1365,7 +1391,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 59,
+   "age": 60,
    "pv": 31
   },
   {
@@ -1381,7 +1407,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 61,
    "pv": 36
   },
   {
@@ -1397,7 +1423,7 @@
    "first7": 8,
    "recent1": 0,
    "recent7": 0,
-   "age": 62,
+   "age": 63,
    "pv": 41
   },
   {
@@ -1413,7 +1439,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 66,
+   "age": 67,
    "pv": 61
   },
   {
@@ -1429,7 +1455,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 69,
+   "age": 70,
    "pv": 84
   },
   {
@@ -1445,7 +1471,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 70,
+   "age": 71,
    "pv": 110
   },
   {
@@ -1461,7 +1487,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 74,
+   "age": 75,
    "pv": 36
   },
   {
@@ -1477,7 +1503,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 76,
+   "age": 77,
    "pv": 36
   },
   {
@@ -1493,7 +1519,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 82,
+   "age": 83,
    "pv": 27
   },
   {
@@ -1509,7 +1535,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 84,
    "pv": 124
   },
   {
@@ -1525,7 +1551,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 84,
    "pv": 40
   },
   {
@@ -1541,7 +1567,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 85,
+   "age": 86,
    "pv": 42
   },
   {
@@ -1557,7 +1583,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 86,
+   "age": 87,
    "pv": 97
   },
   {
@@ -1573,7 +1599,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 88,
+   "age": 89,
    "pv": 39
   },
   {
@@ -1589,7 +1615,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 88,
+   "age": 89,
    "pv": 59
   }
  ],
@@ -1767,6 +1793,10 @@
   {
    "week": "2026-12-21",
    "n": 5
+  },
+  {
+   "week": "2026-12-28",
+   "n": 1
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
