@@ -148,14 +148,14 @@
    "days": 1
   }
  ],
- "updated": "2026-12-30 06:26",
- "followers_now": 81,
- "following_now": 171,
- "followers_diff": 0,
- "likes_total": 268,
+ "updated": "2027-01-01 05:59",
+ "followers_now": 84,
+ "following_now": 180,
+ "followers_diff": 3,
+ "likes_total": 279,
  "likes_today": 0,
- "likes_7d": 23,
- "notes_count": 42,
+ "likes_7d": 25,
+ "notes_count": 43,
  "followers": [
   {
    "date": "2026-10-07",
@@ -500,6 +500,11 @@
   {
    "date": "2026-12-30",
    "v": 81,
+   "src": "daily"
+  },
+  {
+   "date": "2027-01-01",
+   "v": 84,
    "src": "daily"
   }
  ],
@@ -951,11 +956,37 @@
   },
   {
    "date": "2026-12-30",
+   "v": 5,
+   "cum": 273
+  },
+  {
+   "date": "2026-12-31",
+   "v": 5,
+   "cum": 278
+  },
+  {
+   "date": "2027-01-01",
    "v": 0,
-   "cum": 268
+   "cum": 278
   }
  ],
  "articles": [
+  {
+   "key": "n9ffc765d2f08",
+   "title": "いつもの、が通じました｜みやした弁当 日替わりニュース 第5話",
+   "published": "2026-12-31 05:50",
+   "wd": "木",
+   "hour": 5,
+   "cat": "創作全般",
+   "tags": 7,
+   "likes": 2,
+   "comments": 0,
+   "first7": 2,
+   "recent1": 2,
+   "recent7": 2,
+   "age": 1,
+   "pv": 0
+  },
   {
    "key": "n34cedb9fc93e",
    "title": "ゲームの押し入れを、3Dプリンターで本物にした ―― Claude の「3D Builds」で、設計から組み立てまで2日",
@@ -964,12 +995,12 @@
    "hour": 23,
    "cat": "DIY・ものづくり",
    "tags": 11,
-   "likes": 0,
+   "likes": 6,
    "comments": 0,
-   "first7": 0,
-   "recent1": 0,
-   "recent7": 0,
-   "age": 1,
+   "first7": 6,
+   "recent1": 2,
+   "recent7": 6,
+   "age": 3,
    "pv": 47
   },
   {
@@ -983,9 +1014,9 @@
    "likes": 4,
    "comments": 3,
    "first7": 4,
-   "recent1": 1,
+   "recent1": 0,
    "recent7": 4,
-   "age": 3,
+   "age": 5,
    "pv": 52
   },
   {
@@ -1001,7 +1032,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 3,
-   "age": 4,
+   "age": 6,
    "pv": 31
   },
   {
@@ -1017,7 +1048,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 4,
-   "age": 4,
+   "age": 6,
    "pv": 37
   },
   {
@@ -1028,12 +1059,12 @@
    "hour": 19,
    "cat": "DIY・ものづくり",
    "tags": 12,
-   "likes": 5,
+   "likes": 6,
    "comments": 0,
-   "first7": 5,
-   "recent1": 0,
-   "recent7": 5,
-   "age": 5,
+   "first7": 6,
+   "recent1": 1,
+   "recent7": 3,
+   "age": 7,
    "pv": 42
   },
   {
@@ -1048,8 +1079,8 @@
    "comments": 0,
    "first7": 6,
    "recent1": 0,
-   "recent7": 6,
-   "age": 5,
+   "recent7": 1,
+   "age": 7,
    "pv": 20
   },
   {
@@ -1065,7 +1096,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 10,
+   "age": 12,
    "pv": 34
   },
   {
@@ -1081,7 +1112,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 10,
+   "age": 12,
    "pv": 24
   },
   {
@@ -1097,7 +1128,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 10,
+   "age": 12,
    "pv": 27
   },
   {
@@ -1113,7 +1144,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 11,
+   "age": 13,
    "pv": 26
   },
   {
@@ -1129,7 +1160,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 14,
+   "age": 16,
    "pv": 47
   },
   {
@@ -1145,7 +1176,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 17,
+   "age": 19,
    "pv": 35
   },
   {
@@ -1161,7 +1192,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 17,
+   "age": 19,
    "pv": 27
   },
   {
@@ -1177,7 +1208,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 26,
+   "age": 28,
    "pv": 41
   },
   {
@@ -1193,7 +1224,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 27,
+   "age": 29,
    "pv": 27
   },
   {
@@ -1209,7 +1240,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 31,
+   "age": 33,
    "pv": 51
   },
   {
@@ -1225,7 +1256,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 32,
+   "age": 34,
    "pv": 52
   },
   {
@@ -1241,7 +1272,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 35,
+   "age": 37,
    "pv": 48
   },
   {
@@ -1257,7 +1288,7 @@
    "first7": 13,
    "recent1": 0,
    "recent7": 1,
-   "age": 38,
+   "age": 40,
    "pv": 54
   },
   {
@@ -1273,7 +1304,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 39,
+   "age": 41,
    "pv": 35
   },
   {
@@ -1289,7 +1320,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 45,
+   "age": 47,
    "pv": 55
   },
   {
@@ -1305,7 +1336,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 48,
+   "age": 50,
    "pv": 42
   },
   {
@@ -1321,7 +1352,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 49,
+   "age": 51,
    "pv": 54
   },
   {
@@ -1337,7 +1368,7 @@
    "first7": 6,
    "recent1": 0,
    "recent7": 0,
-   "age": 52,
+   "age": 54,
    "pv": 46
   },
   {
@@ -1353,7 +1384,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 54,
+   "age": 56,
    "pv": 41
   },
   {
@@ -1369,7 +1400,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 55,
+   "age": 57,
    "pv": 61
   },
   {
@@ -1385,7 +1416,7 @@
    "first7": 7,
    "recent1": 0,
    "recent7": 0,
-   "age": 57,
+   "age": 59,
    "pv": 72
   },
   {
@@ -1401,7 +1432,7 @@
    "first7": 11,
    "recent1": 0,
    "recent7": 0,
-   "age": 60,
+   "age": 62,
    "pv": 32
   },
   {
@@ -1417,7 +1448,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 61,
+   "age": 63,
    "pv": 36
   },
   {
@@ -1428,12 +1459,12 @@
    "hour": 9,
    "cat": "創作全般",
    "tags": 7,
-   "likes": 9,
+   "likes": 11,
    "comments": 0,
    "first7": 8,
    "recent1": 0,
-   "recent7": 0,
-   "age": 63,
+   "recent7": 1,
+   "age": 65,
    "pv": 44
   },
   {
@@ -1449,7 +1480,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 67,
+   "age": 69,
    "pv": 61
   },
   {
@@ -1465,7 +1496,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 70,
+   "age": 72,
    "pv": 86
   },
   {
@@ -1481,7 +1512,7 @@
    "first7": 9,
    "recent1": 0,
    "recent7": 0,
-   "age": 71,
+   "age": 73,
    "pv": 110
   },
   {
@@ -1497,7 +1528,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 75,
+   "age": 77,
    "pv": 36
   },
   {
@@ -1513,7 +1544,7 @@
    "first7": 5,
    "recent1": 0,
    "recent7": 0,
-   "age": 77,
+   "age": 79,
    "pv": 36
   },
   {
@@ -1529,7 +1560,7 @@
    "first7": 4,
    "recent1": 0,
    "recent7": 0,
-   "age": 83,
+   "age": 85,
    "pv": 27
   },
   {
@@ -1545,7 +1576,7 @@
    "first7": 14,
    "recent1": 0,
    "recent7": 0,
-   "age": 84,
+   "age": 86,
    "pv": 126
   },
   {
@@ -1561,7 +1592,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 84,
+   "age": 86,
    "pv": 40
   },
   {
@@ -1577,7 +1608,7 @@
    "first7": 3,
    "recent1": 0,
    "recent7": 0,
-   "age": 86,
+   "age": 88,
    "pv": 42
   },
   {
@@ -1593,7 +1624,7 @@
    "first7": 2,
    "recent1": 0,
    "recent7": 0,
-   "age": 87,
+   "age": 89,
    "pv": 100
   },
   {
@@ -1609,7 +1640,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 89,
+   "age": 91,
    "pv": 39
   },
   {
@@ -1625,7 +1656,7 @@
    "first7": 1,
    "recent1": 0,
    "recent7": 0,
-   "age": 89,
+   "age": 91,
    "pv": 59
   }
  ],
@@ -1656,9 +1687,9 @@
   },
   {
    "k": "金",
-   "n": 6,
-   "mean": 2.8,
-   "median": 1.5
+   "n": 8,
+   "mean": 3.6,
+   "median": 2.5
   },
   {
    "k": "土",
@@ -1676,9 +1707,9 @@
  "by_hour": [
   {
    "k": "0-5時",
-   "n": 4,
-   "mean": 3.2,
-   "median": 3.5
+   "n": 5,
+   "mean": 3.8,
+   "median": 4
   },
   {
    "k": "6-11時",
@@ -1694,17 +1725,17 @@
   },
   {
    "k": "18-23時",
-   "n": 21,
-   "mean": 4.9,
-   "median": 4
+   "n": 22,
+   "mean": 5.0,
+   "median": 4.5
   }
  ],
  "by_cat": [
   {
    "k": "DIY・ものづくり",
-   "n": 16,
+   "n": 17,
    "mean": 6.2,
-   "median": 5.0
+   "median": 5
   },
   {
    "k": "エンタメ",
@@ -1714,9 +1745,9 @@
   },
   {
    "k": "創作全般",
-   "n": 12,
-   "mean": 4.1,
-   "median": 4.0
+   "n": 13,
+   "mean": 4.2,
+   "median": 4
   },
   {
    "k": "番号63",
@@ -1746,9 +1777,9 @@
   },
   {
    "k": "8個以上",
-   "n": 23,
-   "mean": 5.1,
-   "median": 4
+   "n": 25,
+   "mean": 5.2,
+   "median": 5
   }
  ],
  "weekly_posts": [
@@ -1806,7 +1837,7 @@
   },
   {
    "week": "2026-12-28",
-   "n": 1
+   "n": 2
   }
  ],
  "note": "比べる数は「公開から7日のスキ」。公開から7日たっていない記事は比べに入れない。スキはログインして付いた分だけを日付で数える"
